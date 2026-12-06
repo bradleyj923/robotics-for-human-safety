@@ -1,21 +1,32 @@
 # Who is accountable when a robot acts?
 
-![Illustration linking human judgment and a documented decision](../assets/accountability-route.svg)
+A machine can carry out a task. People remain responsible for the decision to put it there.
 
-*Original illustration, not a photograph of deployed equipment.*
+## Mutually Assured Prosperity (MAP)
 
-A machine can carry out a task. It cannot take responsibility for the decision to put it there.
+**Rival societies both have the right to prosper.** Leaders owe their own people and future generations a better world. They can pursue that duty while respecting the same right for their rivals. One society can become safer, healthier and more prosperous while another does too.
 
-- [ICRC: position on autonomous weapon systems](https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems)
-  The ICRC argues that a loss of human judgment in the use of force raises legal, humanitarian and ethical concerns. It recommends new legally binding limits; those recommendations are not themselves binding rules.
+Cooperation is easier to sustain when both sides benefit, for example by protecting hospitals that rely on shared networks. Shared incentives give each side a reason to keep an agreement. Independent verification makes cooperation credible by giving each side evidence that agreed safeguards work and commitments are kept, even when relations deteriorate.
+
+## Depth, speed and scale
+
+When AI interprets information, machines act in the physical world, and cybersecurity affects what people can see and control, benefits and failures can grow together.
+
+**Illustrative scenario: networked medical evacuation.**
+
+| Dimension | What could help | What could go wrong |
+| --- | --- | --- |
+| **Depth:** What can the system do? | AI could flag changes across several patient readings. | A recommendation could exceed what the clinician authorized. |
+| **Speed:** How quickly can it act? | A remote team could be alerted sooner. | A false alert could trigger a response before anyone checks it. |
+| **Scale:** How far do the effects spread? | Several crews could share access to a specialist. | A shared outage could interrupt care across several crews at once. |
+
+Bradley Shogren remembers a seventh-grade teacher in 1983 warning that a nuclear war could mean the class would never graduate. The analogy to nuclear risk is a lesson in responsibility. Pursue public benefits while taking severe, low-probability harm seriously. The technologies differ in how they cause harm and which safeguards can reduce it.
 
 ## The two records that matter
 
-Before deployment, name who authorizes the use, who can stop it, and who reviews harm afterward. Keep two separate records: what was authorized and why; and what actually happened to the people affected. Ask who can challenge each record and what changes after a failure.
+Before deployment, name who authorizes use, who has the authority and practical ability to stop it, and who reviews harm afterward. Keep one record of what was authorized and why, and a separate record of what happened to the people affected. Who can challenge each record, and what changes after a failure?
 
-## Can rivals agree on what machines must never decide?
-
-In 1983, when I was in seventh grade, a teacher told us we might not graduate if there was a nuclear war. That stuck with me. Today's students face a different version of the question: when robotics, AI and networked infrastructure come together, how do we keep the speed, depth and scale of these tools from outrunning human judgment?
+If a system exceeds human intent, who can pause it before the harm spreads? Ask what an independent reviewer would need to see, such as a realistic exercise showing that the named operator can intervene when routine communications fail. See [the military safety examples](../explore/military-robots-for-safety.md) for failures and safeguards to evaluate.
 
 ## Cooperation and mistrust can coexist
 
@@ -43,9 +54,13 @@ The race language is not uniquely Russian. In 2017 Vladimir Putin told students 
 
 Military policy is not the whole picture. China’s AI Plus policy names applications in science, industry and public services. Russia’s industrial plan sets a 2030 robot-density goal, not a measured result. U.S. industrial-robot installations and U.S. military purchases from commercial AI vendors are different signals and should not be counted together.
 
-## What would a rule both sides could live with look like?
+## A proposed rule both sides could live with
 
-Mutually Assured Prosperity doesn’t require rivals to share a worldview. It asks whether each side has a stake in a rule it would honor even when relations deteriorate. A starting point for debate: no machine gets the final say over lethal force against a person. And civilians should not lose protection just because a company or network serves military customers as well as civilian ones. Under the law of armed conflict, a contract does not turn an entire company or workforce into a military target.
+- [ICRC: position on autonomous weapon systems](https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems)
+
+  The ICRC argues that loss of human judgment in the use of force raises legal, humanitarian and ethical concerns. It recommends new legally binding limits, including a prohibition on autonomous weapons used to target people.
+
+A starting point for debate is to reserve the final decision about lethal force against a person to a human. The ICRC position is a proposal for new rules. Existing protections under the law of armed conflict still matter. A company’s military contract alone does not make its entire workforce or infrastructure a military target.
 
 - Would you accept the same rule if your rival wrote it and your own country had to follow it?
 - Who can withhold or stop a decision, and what evidence would show that their authority was real?

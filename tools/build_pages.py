@@ -28,9 +28,9 @@ PAGES = [
     ("care", "health-and-daily-life.html", "Health & daily life",
      "Exoskeletons, walking assistance, and robots for independence and companionship, with the questions of consent they raise."),
     ("military-safety", "military-robots-for-safety.html", "Military robots that protect people",
-     "Humanitarian mine clearance and research on moving patients to safety."),
+     "Protective uses, possible failures and safeguards for military robotics."),
     ("accountability", "robotics-and-accountability.html", "Who is accountable?",
-     "Human control, civilian protection and who answers when an automated decision goes wrong."),
+     "Human control, civilian protection and how rivals can cooperate and prosper."),
     ("frontiers", "space-and-surgery.html", "Space & surgery",
      "Space robots, a rocket caught by its launch tower, robotic surgery at a distance and next-generation networks."),
     ("industry", "factories-and-construction.html", "Factories & construction",
@@ -50,6 +50,7 @@ PAGES = [
 ]
 GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('sources', '☷')])]
 HOME_SECTIONS = ["start", "guide", "curator"]
+EDITORIAL_CSS_PAGES = {"military-robots-for-safety.html", "robotics-and-accountability.html", "events.html"}
 HOME_DESC = ("A field guide for curious students and builders: rescue stories, real engineering "
              "examples and a challenge at the end of each. Curated by Bradley Shogren.")
 
@@ -142,6 +143,10 @@ def main():
 
     def page(this_file, title, desc, header_html, body):
         url = BASE + ("" if this_file == "index.html" else this_file)
+        editorial_css = (
+            '<link rel="stylesheet" href="assets/editorial.css">'
+            if this_file in EDITORIAL_CSS_PAGES else ""
+        )
         return (
             '<!doctype html><html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -151,9 +156,9 @@ def main():
             '<meta property="og:type" content="article"><meta property="og:site_name" content="%s">'
             '<meta property="og:title" content="%s"><meta property="og:description" content="%s">'
             '<meta property="og:url" content="%s">'
-            "<style>%s%s</style></head><body>%s%s<main>%s</main>%s</body></html>\n"
+            "<style>%s%s</style>%s</head><body>%s%s<main>%s</main>%s</body></html>\n"
         ) % (html.escape(title), html.escape(desc, quote=True), url, SITE, html.escape(title, quote=True),
-             html.escape(desc, quote=True), url, style, EXTRA_CSS, header_html, nav(this_file), body, footer)
+             html.escape(desc, quote=True), url, style, EXTRA_CSS, editorial_css, header_html, nav(this_file), body, footer)
 
     # ---- home page
     hub = ['<section class="section-menu" id="sections"><span class="tag">EXPLORE THE GUIDE</span>'

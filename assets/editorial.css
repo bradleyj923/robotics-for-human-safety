@@ -1,0 +1,96 @@
+/* Shared layout for the two editorial diagrams. The labels remain real text. */
+.editorial-diagram {
+  margin: 1.4rem 0;
+  padding: clamp(12px, 2.4vw, 22px);
+  background: #f4f8f9;
+  border: 1px solid #d5e5e9;
+  border-radius: 16px;
+}
+.editorial-diagram figcaption {
+  color: #385365;
+  font-size: .88rem;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+.diagram-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 0;
+}
+.diagram-row + .diagram-row {
+  border-top: 1px solid #cbdde3;
+  margin-top: 14px;
+  padding-top: 14px;
+}
+.diagram-step {
+  position: relative;
+  padding: 12px;
+  border: 1px solid #c8dbe2;
+  border-radius: 10px;
+  background: #fff;
+}
+.diagram-step dt {
+  color: #25495b;
+  font-size: .86rem;
+  font-weight: 750;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+.diagram-step dd {
+  margin: 0;
+  font-size: .95rem;
+  line-height: 1.48;
+}
+.safety-flow .diagram-step:nth-child(2),
+.lenses .diagram-step:last-child {
+  background: #fff5e1;
+  border-color: #e7d4aa;
+}
+.safety-flow .diagram-step:last-child,
+.lenses .diagram-step:nth-child(2) {
+  background: #e8f6f1;
+  border-color: #b7d9cc;
+}
+.safety-flow .diagram-step + .diagram-step::before {
+  content: "";
+  position: absolute;
+  left: -17px;
+  top: calc(50% - 4px);
+  width: 8px;
+  height: 8px;
+  border: solid #446c79;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+.lenses .diagram-row {
+  grid-template-columns: minmax(0, .8fr) repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.lenses .diagram-step:first-child {
+  background: #21435b;
+  border-color: #21435b;
+  color: #fff;
+}
+.lenses .diagram-step:first-child dt {
+  color: #a0eee5;
+  font-size: 1.08rem;
+}
+.historical-note {
+  background: #eff8f7;
+  border-left: 3px solid #19a8a3;
+  border-radius: 0 12px 12px 0;
+  padding: 14px 18px;
+}
+.historical-note h4 { margin-top: 0; }
+.historical-note p:last-child { margin-bottom: 0; }
+#military-safety a, #accountability a, #events a { white-space: normal; }
+#events h4 a { font-size: inherit; }
+@media (max-width: 640px) {
+  .editorial-diagram .diagram-row { grid-template-columns: 1fr; }
+  .safety-flow .diagram-step + .diagram-step::before {
+    left: calc(50% - 4px);
+    top: -18px;
+    transform: rotate(135deg);
+  }
+}
