@@ -124,6 +124,7 @@
   font-size: .96rem;
   line-height: 1.5;
 }
+.country-grid a { display: inline; }
 @media (max-width: 640px) {
   .country-grid { grid-template-columns: 1fr; }
 }
