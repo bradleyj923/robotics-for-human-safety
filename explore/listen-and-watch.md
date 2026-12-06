@@ -1,10 +1,18 @@
 # Listen, watch, then ask a better question
 
-The official episode pages and chapter outlines were reviewed for these six selections; this is a curated listening guide, not a claim to have watched every episode end to end. Our takeaways are discussion prompts, not quotations from the guests. These are starting points, not a requirement to consume hours of media. Pick one chapter, watch one demonstration, and bring a question back to the group.
+The official episode pages and chapter outlines were reviewed for these seven selections; this is a curated listening guide, not a claim to have watched every episode end to end. Our takeaways are discussion prompts, not quotations from the guests. These are starting points, not a requirement to consume hours of media. Pick one chapter, watch one demonstration, and bring a question back to the group.
 
-## Six Lex Fridman conversations
+## Seven Lex Fridman conversations
 
 Thank you to Lex Fridman for making room for these long, thoughtful conversations, and to the guests for sharing their work, curiosity and hard-earned experience. Their generosity gives students and lifelong learners a chance to hear how ambitious ideas are questioned, tested and built. The links below lead to the original conversations so you can explore them in full.
+
+### Daniel Kokotajlo · Threat of Superintelligent AI and the Future of Human Civilization · Episode 506
+
+**Start here for:** what competition over advanced AI could mean for the people who build it and the societies that will live with it. In the December 1, 2026 episode, Fridman interviews Kokotajlo, an AI researcher who leads the AI Futures Project. They discuss possible futures and policy choices. Treat the timelines as scenarios to examine. [Episode page](https://lexfridman.com/daniel-kokotajlo) · [Official transcript and chapter list](https://lexfridman.com/daniel-kokotajlo-transcript)
+
+**Choose a chapter:** the U.S.–China AI race at **1:38:17**, revisable rules and verification at [**2:02:40**](https://www.youtube.com/watch?v=69lmLakvDdE&t=7360s), the “point of no return” scenario at **2:15:16**, AI war games at **2:28:20**, or the future of humanity at **3:10:56**. These times are for the video and transcript.
+
+**Discuss:** Pick one scenario. What would you need to see before trusting its assumptions? What could competing teams agree to do now that would benefit people on both sides? Bring your answer to the [accountability discussion](../discuss/robotics-and-accountability.md).
 
 ### Marc Raibert · Boston Dynamics and the Future of Robotics · Episode 412
 **Start here for:** movement, balance, dexterity and ambitious engineering. Raibert founded Boston Dynamics. His conversation offers a bridge between the spectacle of a moving robot and the work required to make it capable. [Marc Raibert interview](https://lexfridman.com/marc-raibert/) · [Transcript](https://lexfridman.com/marc-raibert-transcript/)

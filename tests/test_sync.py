@@ -42,7 +42,7 @@ class SyncTests(unittest.TestCase):
         self.assertTrue(any('HTML' not in error and 'seeded-fault' in error for error in errors))
 
     def test_wrong_readme_count(self):
-        self.change('README.md', 'Six conversations with Lex Fridman', 'Four conversations with Lex Fridman')
+        self.change('README.md', 'Seven conversations with Lex Fridman', 'Four conversations with Lex Fridman')
         self.assertTrue(any('README.md: count' in error for error in check_sync.check_parity(self.root)))
 
     def test_missing_home_guide_source(self):
