@@ -66,6 +66,8 @@ A year later, in a [May 1995 meeting in Moscow](https://nsarchive.gwu.edu/docume
 
 In 2000, [Sandia reported a prosthetics partnership](https://www.sandia.gov/labnews/2000/10/06/leg-story/) involving a Russian weapons laboratory and a U.S. orthopedic company. A U.S. Department of Energy nonproliferation program gave former weapons scientists paid civilian work and brought their expertise to a project intended to help people who use prosthetic limbs. That is one way to give both societies something to gain from cooperation.
 
+On November 19, 2026, Donald Trump, Xi Jinping and Vladimir Putin met in Shenzhen, China, on the sidelines of the APEC summit. They issued a [joint declaration](https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/) committing their governments to talks on reducing nuclear risk and preventing the spread of nuclear weapons. The declaration sets out a commitment to dialogue. It contains no arms limits, verification process or common safeguards for AI or robotics. The [Geneva review conference](https://www.ungeneva.org/en/meetings-events/events/observances-special-events/2026/11/seventh-review-conference-high) that same week was a separate meeting of government delegations focused on weapons rules.
+
 For robotics, the question is what competitors could work on together even if the larger rivalry continues. Engineers, researchers and civil society groups can help identify a shared problem, such as keeping medical equipment safe, and bring a proposal to the people who can act on it.
 
 ## Same questions for every government
