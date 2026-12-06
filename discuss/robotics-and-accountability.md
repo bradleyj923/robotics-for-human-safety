@@ -123,13 +123,21 @@ A starting point for debate is to reserve the final decision about lethal force 
 - If a shared network fails, how can rivals report the incident and protect hospitals and other essential services before anyone assumes it was an attack?
 - Who records and investigates civilian harm, including when a contractor designed or operated part of the system?
 
+## Can oversight keep up?
+
+Congress has to build agreement across two chambers, often amid sharp partisan disagreement. A more centralized government can sometimes adopt a rule faster. Public hearings and independent review can expose mistakes that would otherwise go unchallenged. For systems that can act in seconds, the challenge is to keep that scrutiny and get reliable technical evidence to decision-makers before the next deployment.
+
+At the start of the 119th Congress in January 2025, the median age was **64.7 in the Senate** and **57.5 among voting House members**, according to [Pew Research Center](https://www.pewresearch.org/short-reads/2025/03/03/the-changing-face-of-congress-in-7-charts/). Experience matters, and age alone tells us little about technical judgment. Younger people will live with these choices for decades. They also have knowledge to contribute now, alongside experienced legislators, engineers, operators and the people who bear the risks.
+
+At the [December 3, 2026 Senate Banking hearing](https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang), Elizabeth Warren, then the ranking member, questioned Nvidia CEO Jensen Huang about chip sales and whether export controls could be enforced. Take that oversight question into robotics. If a vendor says a machine will stop safely when it loses contact, what evidence can a buyer, regulator or independent reviewer ask to see? Students and early-career teams can help run tests, explain the results in plain language and show policymakers where the rules need to catch up. Shared tests give teams in rival countries a way to compare results even when their governments move at different speeds.
+
 ## What would it mean to say “We tried”?
 
 In Werner Herzog and André Singer’s [documentary *Meeting Gorbachev*](https://thebulletin.org/2019/05/the-10-minute-interview-werner-herzog-on-meeting-gorbachev/), the former Soviet leader is asked how he wants to be remembered. He offers two words, «Мы старались», “We tried.”
 
 If you choose to shape robotics, decide what those words would mean in your own work. In science, math or coding, test the assumption your system most depends on and make the results available to the people who need them. In business, ask what you can afford to maintain safely and which promises the evidence supports. In policy, invite people who will live with the consequences to help write the rules. If you choose defense work, ask whose safety is at stake, what decisions should stay with people, and what you would do if a system could no longer be safely controlled.
 
-Imagine explaining your choices fifty years from now to students who inherited the systems and rules you helped build. They will want to know what you tried while there was still time to change things. Start now. On your next project, choose one way to make the robot safer or more useful to people, ask someone outside your field to challenge your plan, and share what you learn so another team can build on it.
+Imagine explaining your choices fifty years from now to students who inherited the systems and rules you helped build. They will want to know what you did while there was still time to change things. Where a failure could do irreversible harm, getting it right means showing that the safeguard works before people depend on it. Start now. On your next project, choose one way to make the robot safer or more useful to people, ask someone outside your field to challenge your plan, and share what you learn so another team can build on it.
 
 ## Sources and what to look for
 
