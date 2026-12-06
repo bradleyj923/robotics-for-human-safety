@@ -1,16 +1,30 @@
 # Who is accountable when a robot acts?
 
-A machine can carry out a task. People remain responsible for the decision to put it there.
+## Would we get to graduate?
+
+In 1983, Bradley Shogren was in seventh grade when a teacher warned that a nuclear war could mean his class would never graduate. Decisions made far from that classroom could determine whether those students reached adulthood.
+
+Today, you might be one of the people shaping what a machine is allowed to do. You could design the interface, buy the system for a hospital, write a rule for its use, or explain to a community what it can do. When AI interprets what a robot sees and people rely on a network to see what it is doing and intervene, those choices can matter far beyond the room where you made them.
+
+## What the Cold War teaches us about powerful tools
+
+During the Cold War, the U.S. and the Soviet Union built nuclear arsenals that could inflict devastating harm. The logic of **Mutually Assured Destruction (MAD)** was that either side could retaliate even after being attacked. A government that started a nuclear war could bring catastrophe on its own people. A large exchange could devastate cities and put the future of civilization at risk, including for people far from either country. That prospect was meant to deter a first strike. The possibility of miscalculation made communication and arms control matter too.
+
+The people who helped bring the nuclear age into being faced the question of what to do with that knowledge. In 1945, J. Robert Oppenheimer spoke to his Los Alamos colleagues about the responsibility scientists bear for the power their discoveries give society. In 1955, the Russell–Einstein Manifesto called on people across political divides to face the danger together. If your work gives society a capability it has never had, what do you owe the people who will live with it?
+
+A firefighter learns how fire behaves because that knowledge makes it possible to act when people are in danger. Fire also heats homes. Nuclear science helps generate electricity and treat cancer. The lesson for robotics is to understand what a powerful tool can do, including the worst consequences it could have, so people can choose where to use it, what limits to set, and what benefits to work toward. Military robots, networked AI and nuclear weapons pose different kinds of risks. They all raise a question about the responsibilities that come with new capabilities.
 
 ## Mutually Assured Prosperity (MAP)
 
-**Rival societies both have the right to prosper.** Leaders owe their own people and future generations a better world. They can pursue that duty while respecting the same right for their rivals. One society can become safer, healthier and more prosperous while another does too.
+**Rival societies both have the right to prosper.** What if we took the Cold War’s recognition of a shared fate and asked what we could build from it? Leaders owe the people they serve and the generations that come after them a better world. They can pursue that duty while respecting the right of people elsewhere to live safely, get an education, and build a future for their children. Two governments can disagree sharply and still see value in each other’s people having those chances.
 
-Cooperation is easier to sustain when both sides benefit, for example by protecting hospitals that rely on shared networks. Shared incentives give each side a reason to keep an agreement. Independent verification makes cooperation credible by giving each side evidence that agreed safeguards work and commitments are kept, even when relations deteriorate.
+Picture rival countries whose hospitals depend on connected equipment. A serious outage interrupts care. Staff need to keep treating patients while officials work out what happened. Each government has a reason to keep a channel open so that a failure can be reported before anyone assumes it was an attack. They could agree to report disruptions through a common channel, practice keeping essential care running, and let an independent reviewer check whether the agreed safeguards worked. Both societies gain when more people get to go home from those hospitals. Independent verification gives each side evidence that cooperation is holding up, even when relations deteriorate.
+
+This is a choice people can make while the technology and the rules are still taking shape. In the opening of his conversation with Daniel Kokotajlo, Lex Fridman argues for taking both benefits and dangers seriously. At 2:02:40, Kokotajlo asks how countries could revise AI rules as they learn and check whether each side is keeping the agreement. What would you want the agreement to make possible for the people who will live with it?
 
 ## Depth, speed and scale
 
-When AI interprets information, machines act in the physical world, and cybersecurity affects what people can see and control, benefits and failures can grow together.
+Picture a medic caring for a patient in a moving aircraft. The medic could have a specialist on the ground looking at the same readings. Now imagine several crews depending on that connection and the same software. Think about what changes as the system can do more, acts faster, or reaches more people.
 
 **Illustrative scenario: networked medical evacuation.**
 
@@ -20,7 +34,7 @@ When AI interprets information, machines act in the physical world, and cybersec
 | **Speed:** How quickly can it act? | A remote team could be alerted sooner. | A false alert could trigger a response before anyone checks it. |
 | **Scale:** How far do the effects spread? | Several crews could share access to a specialist. | A shared outage could interrupt care across several crews at once. |
 
-Bradley Shogren remembers a seventh-grade teacher in 1983 warning that a nuclear war could mean the class would never graduate. The analogy to nuclear risk is a lesson in responsibility. Pursue public benefits while taking severe, low-probability harm seriously. The technologies differ in how they cause harm and which safeguards can reduce it.
+Pick one benefit you would want as a patient or crew member. What could go wrong if the system does more than its users intended? What would you want to see in a trial before relying on it?
 
 ## The two records that matter
 
@@ -30,7 +44,7 @@ If a system exceeds human intent, who can pause it before the harm spreads? Ask 
 
 ## Cooperation and mistrust can coexist
 
-The post-Cold War period shows both sides of that problem. Russia joined the space-station project as a full partner, even as Boris Yeltsin warned Bill Clinton that NATO enlargement felt like encirclement. We can take that fear seriously without calling later choices inevitable, and take Ukraine’s own security seriously without pretending the history began in 2014 or 2022.
+The same governments can work together on one problem while remaining at odds on another. Russia joined the space-station project as a full partner, even as Boris Yeltsin warned Bill Clinton that NATO enlargement felt like encirclement. We can take that fear seriously without calling later choices inevitable, and take Ukraine’s own security seriously without pretending the history began in 2014 or 2022.
 
 ## Same questions for every government
 
@@ -71,6 +85,16 @@ In Meeting Gorbachev, asked how he would want to be remembered, Gorbachev recall
 
 ## Sources and what to look for
 
+- [National Park Service: Ending the Arms Race With a START](https://www.nps.gov/articles/endingthearmsrace-start.htm)
+  A historical overview of Cold War deterrence and the later arms-reduction negotiations.
+- [J. Robert Oppenheimer’s Los Alamos farewell speech, November 1945](https://www.atomicarchive.com/resources/documents/manhattan-project/oppenheimer-farewell.html)
+  The speech connects the pursuit of scientific knowledge with responsibility for its consequences.
+- [Pugwash Conferences: The Russell–Einstein Manifesto, July 1955](https://pugwash.org/pugwash-history/the-russell-einstein-manifesto/)
+  The manifesto asks people with deep political differences to reckon with a danger they share.
+- [IAEA: How the Atom Benefits Life](https://www.iaea.org/sites/default/files/how-the-atom-benefits-life-video-transcrip.pdf)
+  The video transcript describes peaceful uses, including electricity generation and medical treatment.
+- [Lex Fridman and Daniel Kokotajlo: Future of Human Civilization, transcript](https://lexfridman.com/daniel-kokotajlo-transcript)
+  Read the opening for Fridman’s framing and start at 2:02:40 for Kokotajlo’s proposal for revisable rules and verification.
 - [NASA: The origins of the International Space Station](https://www.nasa.gov/history/space-station-20th-historical-origins-of-iss/)
   Russia’s invitation as a full partner is a concrete example of sharing responsibility in one domain.
 - [Declassified Clinton–Yeltsin meeting, May 1995](https://nsarchive.gwu.edu/document/27172-doc-18-memorandum-conversation-between-president-clinton-and-president-yeltsin)
