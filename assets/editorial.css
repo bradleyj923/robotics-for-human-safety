@@ -85,6 +85,7 @@
 .historical-note h4 { margin-top: 0; }
 .historical-note p:last-child { margin-bottom: 0; }
 #military-safety a, #accountability a, #events a, #watch a { white-space: normal; }
+#accountability .short-source-link { white-space: nowrap; }
 #events h4 a { font-size: inherit; }
 @media (max-width: 640px) {
   .editorial-diagram .diagram-row { grid-template-columns: 1fr; }
