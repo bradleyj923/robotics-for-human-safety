@@ -73,3 +73,10 @@ When the clip is available, the useful questions are concrete: what task is the 
 ## Use original media responsibly
 
 The links lead to creators' videos, photographs and transcripts. This collection does not rehost their media or imply their endorsement. The original sources provide the fullest context and attribution.
+
+## Robotics news roundup
+
+- [The Robot Report: Top 10 robotics stories of November 2026](https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/)
+  Published December 1, this ranks The Robot Report’s most-read November stories. Use it to find leads, not as a ranking of what worked best.
+- [RobotMe: accessible summary](https://robotme.com/articles/top-10-robotics-stories-of-november-2026-a25f9f242d7f)
+  An alternate link if the original does not load.

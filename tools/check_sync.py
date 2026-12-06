@@ -15,6 +15,8 @@ PAIRS = {
     'story': 'stories/from-pass-to-position.md',
     'rescue': 'explore/real-world-robotics.md',
     'care': 'explore/healthcare-and-daily-life.md',
+    'military-safety': 'explore/military-robots-for-safety.md',
+    'accountability': 'discuss/robotics-and-accountability.md',
     'frontiers': 'explore/new-frontiers.md',
     'industry': 'explore/factories-and-construction.md',
     'farm': 'explore/farms-and-food.md',

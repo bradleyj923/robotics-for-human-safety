@@ -27,6 +27,10 @@ PAGES = [
      "Drone-delivered defibrillators, firefighting robots, indoor mapping and hazard sensing, with what is deployed and what is still research."),
     ("care", "health-and-daily-life.html", "Health & daily life",
      "Exoskeletons, walking assistance, and robots for independence and companionship, with the questions of consent they raise."),
+    ("military-safety", "military-robots-for-safety.html", "Military robots that protect people",
+     "Humanitarian mine clearance and research on moving patients to safety."),
+    ("accountability", "robotics-and-accountability.html", "Who is accountable?",
+     "Human control, civilian protection and who answers when an automated decision goes wrong."),
     ("frontiers", "space-and-surgery.html", "Space & surgery",
      "Space robots, a rocket caught by its launch tower, robotic surgery at a distance and next-generation networks."),
     ("industry", "factories-and-construction.html", "Factories & construction",
@@ -44,11 +48,12 @@ PAGES = [
     ("events", "events.html", "Events", "Dates and events connected to this collection."),
     ("sources", "sources.html", "Sources", "Sources and the editorial approach behind every example."),
 ]
+GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('sources', '☷')])]
 HOME_SECTIONS = ["start", "guide", "curator"]
 HOME_DESC = ("A field guide for curious students and builders: rescue stories, real engineering "
              "examples and a challenge at the end of each. Curated by Bradley Shogren.")
 
-EXTRA_CSS = (
+EXTRA_CSS = '\n.section-menu{padding-top:26px}.group{--ink:#06645e;--tint:#e8f6f1;--edge:#add7c8;margin-block:24px}\n.group.build{--ink:#244d8d;--tint:#edf3ff;--edge:#bdcdee}.group.learn{--ink:#785014;--tint:#fff5df;--edge:#e6d0a2}\n.group h3{font-size:17px;margin:0 0 10px;padding:0;border:0;color:var(--ink)}\n.tile-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}\n.tile{display:flex;gap:10px;align-items:flex-start;min-width:0;min-height:72px;white-space:normal;background:var(--tint);border:1px solid var(--edge);border-radius:15px;padding:12px;color:var(--ink);text-decoration:none;line-height:1.35}\n.tile:hover{border-color:var(--ink)}.tile:hover b{text-decoration:underline}.tile b{display:block}.tile small{display:block;color:#3e5362;font-size:.78rem;margin-top:3px}\n.tile-icon{flex:0 0 32px;width:32px;height:32px;display:grid;place-items:center;background:#fff;border-radius:50%;font-size:17px;font-weight:700}\n.route-art{margin:0 0 22px}.route-art img{display:block;width:100%;border-radius:15px}.route-art figcaption{color:#3e5362;font-size:14px;margin-top:6px}\n@media(max-width:740px){.tile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media(max-width:470px){.tile-grid{grid-template-columns:1fr}.tile{min-height:58px}.tile small{font-size:.83rem}}\n@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}\n' + (
     ".hub{display:grid;gap:10px;margin:18px 0 6px}"
     ".hub a{display:block;white-space:normal;font-size:1em;padding:14px 16px;border:1px solid #dbe5e9;"
     "border-radius:10px;text-decoration:none;background:#fff}"
@@ -129,9 +134,9 @@ def main():
         out = ['<nav aria-label="Sections"><div class="inner">']
         cur = ' aria-current="page"' if this_file == "index.html" else ""
         out.append('<a href="./"%s>Start here</a>' % cur)
-        for _, fname, label, _ in PAGES:
-            cur = ' aria-current="page"' if this_file == fname else ""
-            out.append('<a href="%s"%s>%s</a>' % (fname, cur, label))
+        out.append('<a href="%s">All sections</a>' % ("#sections" if this_file == "index.html" else "./#sections"))
+        out.append('<a href="listen-and-watch.html"%s>Listen &amp; watch</a>' %
+                   (' aria-current="page"' if this_file == "listen-and-watch.html" else ""))
         out.append("</div></nav>")
         return "".join(out)
 
@@ -151,13 +156,20 @@ def main():
              html.escape(desc, quote=True), url, style, EXTRA_CSS, header_html, nav(this_file), body, footer)
 
     # ---- home page
-    hub = ['<section id="sections"><span class="tag">ALL SECTIONS</span><div style="height:18px"></div>'
-           "<h2>Choose where to go</h2><div class=\"hub\">"]
-    for _, fname, label, desc in PAGES:
-        hub.append('<a href="%s"><b>%s</b><span>%s</span></a>' % (fname, label, html.escape(desc)))
-    hub.append("</div></section>")
-    note = ('<div class="note"><b>Each section has its own page.</b> Use the links above or the list below. '
-            "Source links open in a new tab so you can explore without losing your place.</div>")
+    hub = ['<section class="section-menu" id="sections"><span class="tag">EXPLORE THE GUIDE</span>'
+           '<div style="height:18px"></div><h2>Choose where to start</h2>'
+           '<p>Find a topic, read one example and bring back a question.</p>']
+    routes = {sid: (fname, label, desc) for sid, fname, label, desc in PAGES}
+    grouped = [sid for _, _, items in GROUPS for sid, _ in items]
+    assert sorted(grouped) == sorted(routes), "Each topic needs exactly one navigation group"
+    for key, title, items in GROUPS:
+        hub.append(f'<div class="group {key}"><h3>{title}</h3><div class="tile-grid">')
+        for sid, icon in items:
+            fname, label, desc = routes[sid]
+            hub.append(f'<a class="tile" href="{fname}"><span class="tile-icon" aria-hidden="true">{icon}</span>'
+                       f'<span><b>{html.escape(label)}</b><small>{html.escape(desc)}</small></span></a>')
+        hub.append("</div></div>")
+    hub.append("</section>")
     redirect = {}
     for i, pg in where.items():
         if pg and pg != "index.html":
@@ -165,7 +177,7 @@ def main():
     script = ("<script>(function(){var m=%s;function go(){var h=location.hash.slice(1);"
               "if(m[h]){location.replace(m[h]);}}go();window.addEventListener('hashchange',go);})();</script>") % (
         "{" + ",".join('"%s":"%s"' % kv for kv in sorted(redirect.items())) + "}")
-    home_body = note + intro + relink(sections["start"], "index.html") + "".join(hub) + relink(sections["guide"], "index.html") + relink(sections["curator"], "index.html")
+    home_body = "".join(hub) + intro + relink(sections["start"], "index.html") + relink(sections["guide"], "index.html") + relink(sections["curator"], "index.html")
     home = page("index.html", SITE, HOME_DESC, header, home_body)
     home = home.replace("</body>", script + "</body>")
     write("index.html", home)
