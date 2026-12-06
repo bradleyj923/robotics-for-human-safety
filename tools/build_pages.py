@@ -50,7 +50,9 @@ PAGES = [
 ]
 GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('sources', '☷')])]
 HOME_SECTIONS = ["start", "guide", "curator"]
-EDITORIAL_CSS_PAGES = {"military-robots-for-safety.html", "robotics-and-accountability.html", "events.html"}
+EDITORIAL_CSS_PAGES = {
+    "military-robots-for-safety.html", "robotics-and-accountability.html", "events.html", "listen-and-watch.html",
+}
 HOME_DESC = ("A field guide for curious students and builders: rescue stories, real engineering "
              "examples and a challenge at the end of each. Curated by Bradley Shogren.")
 

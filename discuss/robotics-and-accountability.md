@@ -10,7 +10,7 @@ Today, you might be one of the people shaping what a machine is allowed to do. Y
 
 During the Cold War, the U.S. and the Soviet Union built nuclear arsenals that could inflict devastating harm. The logic of **Mutually Assured Destruction (MAD)** was that either side could retaliate even after being attacked. A government that started a nuclear war could bring catastrophe on its own people. A large exchange could devastate cities and put the future of civilization at risk, including for people far from either country. That prospect was meant to deter a first strike. The possibility of miscalculation made communication and arms control matter too.
 
-The people who helped bring the nuclear age into being faced the question of what to do with that knowledge. In 1945, J. Robert Oppenheimer spoke to his Los Alamos colleagues about the responsibility scientists bear for the power their discoveries give society. In 1955, the Russell–Einstein Manifesto called on people across political divides to face the danger together. If your work gives society a capability it has never had, what do you owe the people who will live with it?
+The people who helped bring the nuclear age into being faced the question of what to do with that knowledge. In his [November 1945 farewell speech at Los Alamos](https://www.atomicarchive.com/resources/documents/manhattan-project/oppenheimer-farewell.html), J. Robert Oppenheimer spoke to fellow scientists about responsibility for the power their discoveries gave society. The [July 1955 Russell–Einstein Manifesto](https://pugwash.org/pugwash-history/the-russell-einstein-manifesto/) called on people across political divides to face the danger together. If your work gives society a capability it has never had, what do you owe the people who will live with it?
 
 A firefighter learns how fire behaves because that knowledge makes it possible to act when people are in danger. Fire also heats homes. Nuclear science helps generate electricity and treat cancer. The lesson for robotics is to understand what a powerful tool can do, including the worst consequences it could have, so people can choose where to use it, what limits to set, and what benefits to work toward. Military robots, networked AI and nuclear weapons pose different kinds of risks. They all raise a question about the responsibilities that come with new capabilities.
 
@@ -20,7 +20,7 @@ A firefighter learns how fire behaves because that knowledge makes it possible t
 
 Picture rival countries whose hospitals depend on connected equipment. A serious outage interrupts care. Staff need to keep treating patients while officials work out what happened. Each government has a reason to keep a channel open so that a failure can be reported before anyone assumes it was an attack. They could agree to report disruptions through a common channel, practice keeping essential care running, and let an independent reviewer check whether the agreed safeguards worked. Both societies gain when more people get to go home from those hospitals. Independent verification gives each side evidence that cooperation is holding up, even when relations deteriorate.
 
-This is a choice people can make while the technology and the rules are still taking shape. In the opening of his conversation with Daniel Kokotajlo, Lex Fridman argues for taking both benefits and dangers seriously. At 2:02:40, Kokotajlo asks how countries could revise AI rules as they learn and check whether each side is keeping the agreement. What would you want the agreement to make possible for the people who will live with it?
+On [December 1, 2026, in episode 506](https://lexfridman.com/daniel-kokotajlo), Lex Fridman asked AI researcher Daniel Kokotajlo what could happen if the United States and China each tried to get to much more capable AI first. Fridman opens by asking listeners to weigh the benefits and dangers seriously. At [2:02:40 in the video](https://www.youtube.com/watch?v=69lmLakvDdE&t=7360s), Kokotajlo proposes an agreement that countries could revise as they learn, with ways to check whether each side is keeping it. The conversation explores possible futures. Its question for MAP is what such an agreement could help people in both societies build. The [official transcript](https://lexfridman.com/daniel-kokotajlo-transcript) has the full exchange, and [Listen & watch](../explore/listen-and-watch.md) has suggested chapters.
 
 ## Depth, speed and scale
 
@@ -44,25 +44,35 @@ If a system exceeds human intent, who can pause it before the harm spreads? Ask 
 
 ## Cooperation and mistrust can coexist
 
-The same governments can work together on one problem while remaining at odds on another. Russia joined the space-station project as a full partner, even as Boris Yeltsin warned Bill Clinton that NATO enlargement felt like encirclement. We can take that fear seriously without calling later choices inevitable, and take Ukraine’s own security seriously without pretending the history began in 2014 or 2022.
+When the Cold War ended, the United States and Russia had to decide where former adversaries could work together. In 1993, Russia was invited to become a full partner in the project that became the [International Space Station](https://www.nasa.gov/history/space-station-20th-historical-origins-of-iss/). In a [June 28, 1994 letter to Bill Clinton](https://nsarchive.gwu.edu/document/27155-doc-01-yeltsin-letter-clinton), Russian President Boris Yeltsin proposed joint work on peacekeeping and nuclear nonproliferation. He wrote that “only the united will of the world powers” could keep North Korea in the Non-Proliferation Treaty and suggested that Russia and the United States bring joint proposals to the Naples summit.
+
+A year later, in a [May 1995 meeting in Moscow](https://nsarchive.gwu.edu/document/27172-doc-18-memorandum-conversation-between-president-clinton-and-president-yeltsin), Yeltsin told Clinton that bringing new countries into NATO, the North Atlantic military alliance, looked to Russia like encirclement. Clinton explained why his government supported enlargement. Read the two records together. You can see what Yeltsin hoped the partnership could accomplish and where he thought U.S. policy put it under strain.
+
+For robotics, the question is what competitors could work on together even if the larger rivalry continues. Engineers, researchers and civil society groups can help identify a shared problem, such as keeping medical equipment safe, and bring a proposal to the people who can act on it.
 
 ## Same questions for every government
 
-The UN and ICRC warned in August 2026 about crossing a moral red line: machines autonomously targeting people. The U.S., Russia and China all participated in the November Geneva conference. None appears on Spain’s published list of governments endorsing the separate 2026 military AI statement. Participation, endorsement, domestic rules and actual practice are four different things. The Dec. 3 UN General Assembly vote did not create a treaty.
+Suppose a contractor says its system has “human oversight.” Does a person have the information, time and authority to stop it before it uses force? That question matters to the engineer writing a test and to the civilians who would live with the result. In an [August 25, 2026 joint appeal](https://www.ungeneva.org/en/news-media/press-release/2026/08/renewed-call-united-nations-secretary-general-and-president), the UN Secretary-General and the president of the International Committee of the Red Cross (ICRC) called for rules to protect people and keep human judgment in decisions over life and death. They urged governments to prohibit systems that target people autonomously.
 
-| Country or group | Public record |
-|---|---|
-| United States | Participated in Geneva; voted no on the Dec. 3 UN resolution. Its defense directive requires appropriate levels of human judgment over the use of force. [U.S. defense directive](https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/300009p.pdf) |
-| Russia | Participated in Geneva; voted no on the Dec. 3 resolution. Its UN mission favors discussion by experts under the existing weapons convention. [Russian UN mission](https://russiaun.ru/en/news/223092026) |
-| China | Participated in Geneva; abstained Dec. 3. Its published military AI position calls for human responsibility and international dialogue. [Chinese Foreign Ministry](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/jks_665232/kjlc_665236/AI/202112/t20211214_10469512.html) |
-| Canada and European allies | Canada, France, Germany and the UK endorsed Spain’s voluntary statement. NATO separately has principles for responsible AI use, including accountability and governability. [NATO AI strategy](https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2024/07/10/summary-of-natos-revised-artificial-intelligence-ai-strategy) |
-| Japan and South Korea | Both endorsed Spain’s statement. Both also have substantial industrial robotics markets; those civilian installations tell us nothing about military autonomy. [Industrial robotics data](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally) |
-| India and Brazil | India backed informal UN exchanges on military AI. Brazil helped sponsor the 2026 draft resolution on lethal autonomous weapons. Those are distinct steps. [Brazil and other draft sponsors](https://digitallibrary.un.org/record/4130858) |
-| Saudi Arabia, UAE and Iran | Saudi Arabia and Iran abstained on the October committee draft. Separately, Saudi Arabia’s HUMAIN program names healthcare, energy and industry; the UAE’s strategy covers both robotic healthcare and defense-related industry. These examples are not comparable measures of military practice. [October UN committee record](https://press.un.org/en/2026/gadis3781.doc.htm) |
+Three public records show how that debate moves from concern to policy.
+
+- **A forum for writing weapons rules.** At the [November 16–20 review conference in Geneva](https://www.ungeneva.org/en/meetings-events/events/observances-special-events/2026/11/seventh-review-conference-high), governments met under the Convention on Certain Conventional Weapons, an existing treaty framework for limiting weapons that cause excessive suffering or harm civilians indiscriminately. The conference [continued the experts’ work](https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-SeventhReview_Conference_%282026%29/CCW-CONF.VII-CRP.1-Rev.3.pdf#page=6) and endorsed a set of possible elements without settling the form of any new rules. The [attendance record](https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-SeventhReview_Conference_%282026%29/CCW-CONF.VII-CRP.1-Rev.3.pdf#page=2) lists the United States, Russia, China, Saudi Arabia and the UAE as treaty parties that participated, and Iran as an observer. That tells us who was in the room.
+- **A voluntary statement on military AI.** Spain, the Netherlands and South Korea hosted the February 2026 Responsible AI in the Military Domain summit in A Coruña. It covered military AI more broadly than autonomous weapons. Spain’s [published endorsement list](https://www.exteriores.gob.es/en/REAIM2026/Paginas/default.aspx) includes Canada, France, Germany, the UK, Japan and South Korea. The United States, Russia and China do not appear on that list. Endorsement shows public support for this statement. Participation in another forum tells you who joined that discussion.
+- **A vote on a resolution.** Brazil was among the sponsors of the [October draft on lethal autonomous weapons](https://digitallibrary.un.org/record/4130858). On December 3 the UN General Assembly [adopted the resolution](https://transcripts.un.org/en/ga/81/46) by 168 votes to 5, with 9 abstentions. The vote established the Assembly’s position on that text. A binding agreement would require further steps.
+
+| Country | What the dated document tells us |
+| --- | --- |
+| United States | [DoD Directive 3000.09](https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/300009p.pdf), issued in January 2023 and still listed in the [department’s directives index](https://www.esd.whs.mil/Directives/issuances/dodd/), calls for appropriate levels of human judgment over the use of force. The directive gives a standard to check against a program’s tests and actual use. |
+| Russia | In a [September 2026 Security Council statement](https://russiaun.ru/en/news/223092026), Russia’s UN mission described human control as central to reducing risk and argued for discussion through the existing weapons convention’s expert group. The statement records Russia’s position on who should negotiate. |
+| China | China’s [December 2021 position paper](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/jks_665232/kjlc_665236/AI/202112/t20211214_10469512.html) called for human responsibility and international dialogue. Its [April 2025 submission to the UN](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/jks_665232/kjlc_665236/AI/202504/t20250421_11598983.html) returned to that paper and called for controllable military AI and cooperation on governance. Both are statements of policy positions. |
+
+Try this with any government’s claim about human control. Ask what the words would require in a real deployment, what evidence an outside reviewer could see, and who answers if the safeguard fails. Would you accept the same evidence from your own government and from a rival?
 
 ## How leaders talk about the AI race
 
-The race language is not uniquely Russian. In 2017 Vladimir Putin told students that the AI leader would rule the world, then said a monopoly would be undesirable and that Russia would share the technology if it led. Those were stated intentions, not evidence of practice. The U.S. later titled its own plan “Winning the AI Race.” The question for both countries is whether the policies behind those words leave room for shared rules.
+Speaking to students on September 1, 2017, Vladimir Putin said that “the one who becomes the leader in this sphere will be the ruler of the world,” according to the [Associated Press translation](https://www.ksl.com/article/45634364). In the same remarks he warned against a monopoly and said Russia would be prepared to share its expertise. In July 2025 the White House titled its own AI plan [“Winning the AI Race”](https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/).
+
+Race language makes it easy to ask who gets there first. For a robotics team, an equally practical question is whether a deadline or fear of falling behind would lead you to cut a safety test. What could competing labs, companies or countries agree to check so teams have room to do the work well?
 
 ## What industry is building
 
@@ -81,7 +91,13 @@ A starting point for debate is to reserve the final decision about lethal force 
 - If a shared network fails, how can rivals report the incident and protect hospitals and other essential services before anyone assumes it was an attack?
 - Who records and investigates civilian harm, including when a contractor designed or operated part of the system?
 
-In Meeting Gorbachev, asked how he would want to be remembered, Gorbachev recalls two words: «Мы старались», “We tried.” He was reflecting on his experience, not offering a robotics policy. The words still pose a fair question for the next generation: what would it mean to do everything in our power to keep rivals talking?
+## What would it mean to say “We tried”?
+
+In Werner Herzog and André Singer’s documentary *Meeting Gorbachev*, the former Soviet leader is asked how he wants to be remembered. He offers two words, «Мы старались», “We tried.”
+
+If you choose to shape robotics, decide what those words would mean in your own work. In science, math or coding, test the assumption your system most depends on and make the results available to the people who need them. In business, ask what you can afford to maintain safely and which promises the evidence supports. In policy, invite people who will live with the consequences to help write the rules. If you choose defense work, ask whose safety is at stake, what decisions should stay with people, and what you would do if a system could no longer be safely controlled.
+
+Pick one action you can take on your next project. Ask a teammate or someone outside your field to help you see what you missed. The work of leaving a better world starts with decisions like these.
 
 ## Sources and what to look for
 
@@ -97,30 +113,26 @@ In Meeting Gorbachev, asked how he would want to be remembered, Gorbachev recall
   Read the opening for Fridman’s framing and start at 2:02:40 for Kokotajlo’s proposal for revisable rules and verification.
 - [NASA: The origins of the International Space Station](https://www.nasa.gov/history/space-station-20th-historical-origins-of-iss/)
   Russia’s invitation as a full partner is a concrete example of sharing responsibility in one domain.
+- [Yeltsin’s letter to Clinton, June 28, 1994](https://nsarchive.gwu.edu/document/27155-doc-01-yeltsin-letter-clinton)
+  Yeltsin proposes areas where both countries could work together, including nonproliferation.
 - [Declassified Clinton–Yeltsin meeting, May 1995](https://nsarchive.gwu.edu/document/27172-doc-18-memorandum-conversation-between-president-clinton-and-president-yeltsin)
   The contemporaneous record shows how differently the two presidents understood NATO enlargement.
-- [UN and ICRC: The August 2026 warning](https://transcripts.un.org/en/briefing/geneva/2026-08-25)
-  The warning is about allowing machines to decide whom to attack, not about robotics research generally.
+- [UN and ICRC: Joint appeal, August 2026](https://www.ungeneva.org/en/news-media/press-release/2026/08/renewed-call-united-nations-secretary-general-and-president)
+  The appeal asks governments to negotiate legally binding prohibitions and restrictions on autonomous weapon systems.
 - [UN: November Geneva conference](https://www.ungeneva.org/en/meetings-events/events/observances-special-events/2026/11/seventh-review-conference-high)
   Governments continued work on possible rules. No dedicated autonomous-weapons treaty was adopted there.
 - [Spain: 2026 military AI summit outcome and endorsements](https://www.exteriores.gob.es/en/REAIM2026/Paginas/default.aspx)
-  A voluntary outcome. Not signing is not the same as not attending.
-- [UN: December General Assembly vote](https://transcripts.un.org/en/ga/81/46)
-  The vote records a public position on one resolution, not proof of what a state deploys.
-- [India at the UN First Committee](https://transcripts.un.org/en/ga/c1/81/16/2)
-  India describes supporting informal exchanges on military AI.
-- [Saudi Vision 2030: HUMAIN](https://www.vision2030.gov.sa/en/explore/projects/humain)
-  Saudi Arabia’s stated civilian AI priorities include healthcare, energy, industry and finance.
-- [UAE: Fourth Industrial Revolution strategy](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/industry-science-and-technology/the-uae-strategy-for-the-fourth-industrial-revolution)
-  The strategy distinguishes robotic healthcare from defense-related industrial ambitions.
+  Spain publishes the summit outcome and lists the governments that endorsed the voluntary statement.
+- [UN: December General Assembly meeting (automated transcript)](https://transcripts.un.org/en/ga/81/46)
+  See vote 120 for adoption of the lethal autonomous weapons resolution as a whole.
 - [ICRC: Military operations in space](https://www.icrc.org/en/law-and-policy/military-operations-space)
   Civilian reliance on shared infrastructure matters when assessing harm.
 - [UN: Global mechanism on security of information and communications technologies](https://webtv.un.org/en/asset/k14/k14hbvhuvt)
   A separate forum for working on cyber risks across borders.
 - [Meeting Gorbachev: The gravestone question](https://thebulletin.org/2019/05/the-10-minute-interview-werner-herzog-on-meeting-gorbachev/)
   Werner Herzog discusses the scene in which Gorbachev recalls the words “We tried.”
-- [Putin’s 2017 student Q&A (contemporary AP report)](https://www.dailyherald.com/20170901/news/putin-leader-in-artificial-intelligence-will-rule-world/)
-  Read the warning about monopoly alongside the line about winning.
+- [Associated Press: Putin’s September 2017 remarks to students](https://www.ksl.com/article/45634364)
+  Read the remarks on AI leadership alongside his warning about monopoly.
 - [White House: U.S. AI Action Plan](https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/)
   The plan explicitly frames AI leadership as a race.
 - [China State Council: AI Plus](https://english.www.gov.cn/policies/latestreleases/202508/27/content_WS68ae7976c6d0868f4e8f51a0.html)

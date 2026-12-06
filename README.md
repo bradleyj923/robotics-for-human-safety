@@ -31,7 +31,7 @@ This collection, curated by **[Bradley Shogren](https://bradleyshogren.com)**, b
 ### Stories and resources
 
 - [Why it matters](stories/from-pass-to-position.md)
-- [Listen & watch (Six conversations with Lex Fridman and a robotics news roundup)](explore/listen-and-watch.md)
+- [Listen & watch (Seven conversations with Lex Fridman and a robotics news roundup)](explore/listen-and-watch.md)
 - [Build a better future](discuss/questions-and-shared-standards.md)
 - [Events](events/README.md)
 - [Sources](SOURCES.md)
