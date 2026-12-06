@@ -24,7 +24,15 @@ On [December 1, 2026, in episode 506](https://lexfridman.com/daniel-kokotajlo), 
 
 ## Depth, speed and scale
 
-Picture a medic caring for a patient in a moving aircraft. The medic could have a specialist on the ground looking at the same readings. Now imagine several crews depending on that connection and the same software. Think about what changes as the system can do more, acts faster, or reaches more people.
+Start with the robot. A computer can flag a hazard on a screen. A robot can go into the room, move equipment, or carry a person out. **Robotics** gives software a way to act in the physical world. **AI** can help interpret what sensors see and suggest what to do. **Cybersecurity** helps protect the readings, commands and updates that people rely on to steer or stop the machine. **Geopolitics** shapes who can buy and maintain it, whose suppliers and rules it depends on, and whether countries share what they learn when things go wrong.
+
+Together these technologies can change three things at once:
+
+- **Depth** is how much of a task the system can carry out. A rescue robot might go from sending pictures to recognizing an obstruction and helping move it. An error now has a physical consequence.
+- **Speed** is how quickly it goes from sensing to acting. Faster alerts could buy a medic time. Faster movement can also leave a person too little time to spot a mistake and intervene.
+- **Scale** is how many people, places or machines can be affected. A fleet could help crews in several towns at once. One faulty update or loss of a shared service could put several crews out of action at once.
+
+Imagine a medic in a moving aircraft who can get help from a specialist on the ground. Now imagine several crews relying on the same connection and software. The examples below show how the benefits and the risks change as the system takes on more work, acts sooner and reaches more people.
 
 **Illustrative scenario: networked medical evacuation.**
 
@@ -42,11 +50,21 @@ Before deployment, name who authorizes use, who has the authority and practical 
 
 If a system exceeds human intent, who can pause it before the harm spreads? Ask what an independent reviewer would need to see, such as a realistic exercise showing that the named operator can intervene when routine communications fail. See [the military safety examples](../explore/military-robots-for-safety.md) for failures and safeguards to evaluate.
 
+## A safeguard other teams can test
+
+Brad’s [two-ledger idea](../explore/nature-and-curiosity.md) asks us to reckon with how the world behaves and what we choose to value. A machine keeps moving according to its design and the physical conditions around it while people argue about policy. A failure can cross borders through a shared supplier or software update. The choice is whether teams learn from one another and agree on how to recognize a failure before they have to deal with one.
+
+Start with something a classroom team can test. If a ground robot loses its connection in a corridor, what should it do to keep people nearby safe? Write the test so a team in another country could repeat it: agree on the conditions, what the robot must do, how quickly it must respond, and what the observer records. Check the robot’s motion, what the AI reports when it lacks reliable information, and whether people can still intervene. Publish the agreed limits and share the outcome in a form other teams can recognize, with independent review where the stakes warrant it.
+
+The [ISO standard for industrial robot applications](https://www.iso.org/standard/73934.html), [NIST’s AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) and [NIST’s guide to securing technology that controls physical processes](https://csrc.nist.gov/pubs/sp/800/82/r3/final) give teams places to start. MAP gives them a reason to bring rivals to the table: both societies get to prosper, and leaders owe the next generation systems that protect people. Shared tests make agreements credible and give teams a way to revise them as they learn.
+
 ## Cooperation and mistrust can coexist
 
 When the Cold War ended, the United States and Russia had to decide where former adversaries could work together. In 1993, Russia was invited to become a full partner in the project that became the [International Space Station](https://www.nasa.gov/history/space-station-20th-historical-origins-of-iss/). In a [June 28, 1994 letter to Bill Clinton](https://nsarchive.gwu.edu/document/27155-doc-01-yeltsin-letter-clinton), Russian President Boris Yeltsin proposed joint work on peacekeeping and nuclear nonproliferation. He wrote that “only the united will of the world powers” could keep North Korea in the Non-Proliferation Treaty and suggested that Russia and the United States bring joint proposals to the Naples summit.
 
 A year later, in a [May 1995 meeting in Moscow](https://nsarchive.gwu.edu/document/27172-doc-18-memorandum-conversation-between-president-clinton-and-president-yeltsin), Yeltsin told Clinton that bringing new countries into NATO, the North Atlantic military alliance, looked to Russia like encirclement. Clinton explained why his government supported enlargement. Read the two records together. You can see what Yeltsin hoped the partnership could accomplish and where he thought U.S. policy put it under strain.
+
+In 2000, [Sandia reported a prosthetics partnership](https://www.sandia.gov/labnews/2000/10/06/leg-story/) involving a Russian weapons laboratory and a U.S. orthopedic company. A U.S. Department of Energy nonproliferation program gave former weapons scientists paid civilian work and brought their expertise to a project intended to help people who use prosthetic limbs. That is one way to give both societies something to gain from cooperation.
 
 For robotics, the question is what competitors could work on together even if the larger rivalry continues. Engineers, researchers and civil society groups can help identify a shared problem, such as keeping medical equipment safe, and bring a proposal to the people who can act on it.
 
@@ -74,9 +92,23 @@ Speaking to students on September 1, 2017, Vladimir Putin said that “the one w
 
 Race language makes it easy to ask who gets there first. For a robotics team, an equally practical question is whether a deadline or fear of falling behind would lead you to cut a safety test. What could competing labs, companies or countries agree to check so teams have room to do the work well?
 
-## What industry is building
+## Seven snapshots of robotics around the world
 
-Military policy is not the whole picture. China’s AI Plus policy names applications in science, industry and public services. Russia’s industrial plan sets a 2030 robot-density goal, not a measured result. U.S. industrial-robot installations and U.S. military purchases from commercial AI vendors are different signals and should not be counted together.
+Compare what people are building with one choice their institutions have made about investment, access or cooperation. The examples are dated snapshots. The [International Federation of Robotics’ 2026 report](https://ifr.org/ifr-press-releases/five-million-robots-now-operate-in-factories-globally) supplies comparable 2025 factory-installation data. A research prototype, a government goal and a factory installation answer different questions.
+
+| Country | What people are building or using | Policy or partnership |
+| --- | --- | --- |
+| United States | Second-largest market for new industrial robot installations in 2025, behind China. | The FCC [restricted equipment authorization for covered foreign-made advanced robotic devices](https://docs.fcc.gov/public/attachments/DA-26-996A1.pdf) in July 2026, with a conditional approval pathway. |
+| China | Largest market for new industrial robot installations in 2025. | [AI Plus](https://english.www.gov.cn/policies/latestreleases/202508/27/content_WS68ae7976c6d0868f4e8f51a0.html) promotes applications in industry and public services. An [export licensing notice](https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_a8622cfc2b124b97b60c31f6ff0b3cc1.html) covers specified legged robots and related items from December 29, 2026. |
+| Russia | Tomsk Polytechnic [built an inspection robot prototype](https://news.tpu.ru/en/news/archive/domestic-robotic-complex-to-inspect-communications-of-radiation-hazardous-facilities-created-at-tpu/) for hazardous industrial facilities. | A [federal program](https://static.government.ru/media/files/ZsnFICpxWknEXeTfQdmcFHNei2FhcR0A.pdf#page=165) sets a 2030 factory robot-density target. Its UN mission favors talks through the existing weapons convention. |
+| Israel | The [Israel Innovation Authority backed a fruit-picking robot project](https://innovationisrael.org.il/en/importWinner/517116000/). | The defense ministry set up an [AI and autonomy office](https://mod.gov.il/en/press-releases/press-room/israel-mod-establishes-ai-and-autonomy-administration) in 2025. In 2026 an [Israeli industry delegation to Finland](https://mod.gov.il/en/press-releases/press-room/israel-mod-s-defense-industry-delegation-gathers-in-helsinki-featuring-combat-proven-technologies-and-defense-startups) focused in part on uncrewed aircraft and autonomous systems. |
+| Japan | A major industrial robotics market, with electronics among its largest customers. | Its [2026 Defense AI Vision](https://www.mod.go.jp/en/article/2026/11/eb1a5ea962001c971ef367c035ec5bbb9a104dd6.html) calls for humans to command and take responsibility. Japan endorsed the voluntary statement in A Coruña. |
+| South Korea | A major industrial robotics market, with strong use in electronics manufacturing. | It co-hosted the A Coruña summit on responsible military AI and endorsed the joint statement. |
+| Germany | Europe’s largest market for new industrial robot installations in 2025. | Germany endorsed the A Coruña statement. The [EU’s Horizon Europe program](https://digital-strategy.ec.europa.eu/en/activities/horizon-europe-funding-digital) supports cross-border research in AI, data and robotics. |
+
+Several countries build on the same factory applications or endorse the same principles. They also take different approaches to who can buy and sell advanced hardware. For a robotics company, that can determine whether a product can be certified in a market or a shipment needs a license. The U.S. FCC equipment rules and China’s export licensing restrictions act at different points in a sale. Before promising a delivery, find out which rules apply to the product, buyer and intended use. The U.S. Bureau of Industry and Security describes [civil penalties and criminal consequences for willful violations](https://www.bis.gov/media/documents/fincenjointnoticeusexportcontrolsfinal508.pdf#page=9).
+
+Suppliers and alliances can change. Ask which safeguards should still apply across markets, even if two countries compete or restrict trade. A company could protect sensitive designs and still agree to report a safety failure in a format other operators recognize.
 
 ## A proposed rule both sides could live with
 
@@ -93,51 +125,17 @@ A starting point for debate is to reserve the final decision about lethal force 
 
 ## What would it mean to say “We tried”?
 
-In Werner Herzog and André Singer’s documentary *Meeting Gorbachev*, the former Soviet leader is asked how he wants to be remembered. He offers two words, «Мы старались», “We tried.”
+In Werner Herzog and André Singer’s [documentary *Meeting Gorbachev*](https://thebulletin.org/2019/05/the-10-minute-interview-werner-herzog-on-meeting-gorbachev/), the former Soviet leader is asked how he wants to be remembered. He offers two words, «Мы старались», “We tried.”
 
 If you choose to shape robotics, decide what those words would mean in your own work. In science, math or coding, test the assumption your system most depends on and make the results available to the people who need them. In business, ask what you can afford to maintain safely and which promises the evidence supports. In policy, invite people who will live with the consequences to help write the rules. If you choose defense work, ask whose safety is at stake, what decisions should stay with people, and what you would do if a system could no longer be safely controlled.
 
-Pick one action you can take on your next project. Ask a teammate or someone outside your field to help you see what you missed. The work of leaving a better world starts with decisions like these.
+Imagine explaining your choices fifty years from now to students who inherited the systems and rules you helped build. They will want to know what you tried while there was still time to change things. Start now. On your next project, choose one way to make the robot safer or more useful to people, ask someone outside your field to challenge your plan, and share what you learn so another team can build on it.
 
 ## Sources and what to look for
 
-- [National Park Service: Ending the Arms Race With a START](https://www.nps.gov/articles/endingthearmsrace-start.htm)
-  A historical overview of Cold War deterrence and the later arms-reduction negotiations.
-- [J. Robert Oppenheimer’s Los Alamos farewell speech, November 1945](https://www.atomicarchive.com/resources/documents/manhattan-project/oppenheimer-farewell.html)
-  The speech connects the pursuit of scientific knowledge with responsibility for its consequences.
-- [Pugwash Conferences: The Russell–Einstein Manifesto, July 1955](https://pugwash.org/pugwash-history/the-russell-einstein-manifesto/)
-  The manifesto asks people with deep political differences to reckon with a danger they share.
-- [IAEA: How the Atom Benefits Life](https://www.iaea.org/sites/default/files/how-the-atom-benefits-life-video-transcrip.pdf)
-  The video transcript describes peaceful uses, including electricity generation and medical treatment.
-- [Lex Fridman and Daniel Kokotajlo: Future of Human Civilization, transcript](https://lexfridman.com/daniel-kokotajlo-transcript)
-  Read the opening for Fridman’s framing and start at 2:02:40 for Kokotajlo’s proposal for revisable rules and verification.
-- [NASA: The origins of the International Space Station](https://www.nasa.gov/history/space-station-20th-historical-origins-of-iss/)
-  Russia’s invitation as a full partner is a concrete example of sharing responsibility in one domain.
-- [Yeltsin’s letter to Clinton, June 28, 1994](https://nsarchive.gwu.edu/document/27155-doc-01-yeltsin-letter-clinton)
-  Yeltsin proposes areas where both countries could work together, including nonproliferation.
-- [Declassified Clinton–Yeltsin meeting, May 1995](https://nsarchive.gwu.edu/document/27172-doc-18-memorandum-conversation-between-president-clinton-and-president-yeltsin)
-  The contemporaneous record shows how differently the two presidents understood NATO enlargement.
-- [UN and ICRC: Joint appeal, August 2026](https://www.ungeneva.org/en/news-media/press-release/2026/08/renewed-call-united-nations-secretary-general-and-president)
-  The appeal asks governments to negotiate legally binding prohibitions and restrictions on autonomous weapon systems.
-- [UN: November Geneva conference](https://www.ungeneva.org/en/meetings-events/events/observances-special-events/2026/11/seventh-review-conference-high)
-  Governments continued work on possible rules. No dedicated autonomous-weapons treaty was adopted there.
-- [Spain: 2026 military AI summit outcome and endorsements](https://www.exteriores.gob.es/en/REAIM2026/Paginas/default.aspx)
-  Spain publishes the summit outcome and lists the governments that endorsed the voluntary statement.
-- [UN: December General Assembly meeting (automated transcript)](https://transcripts.un.org/en/ga/81/46)
-  See vote 120 for adoption of the lethal autonomous weapons resolution as a whole.
-- [ICRC: Military operations in space](https://www.icrc.org/en/law-and-policy/military-operations-space)
-  Civilian reliance on shared infrastructure matters when assessing harm.
-- [UN: Global mechanism on security of information and communications technologies](https://webtv.un.org/en/asset/k14/k14hbvhuvt)
-  A separate forum for working on cyber risks across borders.
-- [Meeting Gorbachev: The gravestone question](https://thebulletin.org/2019/05/the-10-minute-interview-werner-herzog-on-meeting-gorbachev/)
-  Werner Herzog discusses the scene in which Gorbachev recalls the words “We tried.”
-- [Associated Press: Putin’s September 2017 remarks to students](https://www.ksl.com/article/45634364)
-  Read the remarks on AI leadership alongside his warning about monopoly.
-- [White House: U.S. AI Action Plan](https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/)
-  The plan explicitly frames AI leadership as a race.
-- [China State Council: AI Plus](https://english.www.gov.cn/policies/latestreleases/202508/27/content_WS68ae7976c6d0868f4e8f51a0.html)
-  A civilian and industrial policy, not a military-use inventory.
-- [Russian federal industrial program, section 5.7](https://static.government.ru/media/files/ZsnFICpxWknEXeTfQdmcFHNei2FhcR0A.pdf#page=165)
-  The industrial robotics target is a government objective, not evidence it was reached.
-- [White House: June 2026 military AI memorandum](https://www.whitehouse.gov/presidential-actions/2026/06/national-security-presidential-memorandum-nspm-11/)
-  Directs military AI procurement from multiple commercial vendors; not a census of deployed systems.
+- [Cold War deterrence (National Park Service)](https://www.nps.gov/articles/endingthearmsrace-start.htm). Compare the choice to deter a first strike with the later work of making arms reductions credible. What would a robotics agreement need people to check?
+- [Peaceful uses of nuclear science (IAEA)](https://www.iaea.org/sites/default/files/how-the-atom-benefits-life-video-transcrip.pdf). Electricity and medicine give concrete examples of what society gains when it develops a powerful technology for public benefit.
+- [Industrial robot safety (ISO 10218-2)](https://www.iso.org/standard/73934.html). Look at the whole installation, including people, equipment and surroundings. Ask what changes when the robot leaves a controlled factory floor.
+- [Cybersecurity for physical systems (NIST)](https://csrc.nist.gov/pubs/sp/800/82/r3/final). Ask which security failures can change what a machine does in a real room. What would the team need to test before putting people near it?
+- [Industrial robotics data (International Federation of Robotics)](https://ifr.org/ifr-press-releases/five-million-robots-now-operate-in-factories-globally). Compare factory installations using the same measure. What else would you need to know about hospitals, farms, or military robotics?
+- [Episode 506 transcript (Lex Fridman and Daniel Kokotajlo)](https://lexfridman.com/daniel-kokotajlo-transcript). Take the idea of revisable rules and verification and apply it to a robot. What evidence should a buyer, operator or independent reviewer be able to see?

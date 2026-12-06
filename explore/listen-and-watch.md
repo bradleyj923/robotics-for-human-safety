@@ -50,6 +50,10 @@ Thank you to Lex Fridman for making room for these long, thoughtful conversation
 
 **Our takeaway:** Moving through a home means interacting with an uncertain physical world. Pair the walking discussion with exoskeletons and the touch discussion with an assistive gripper. What can a robot learn from contact that a camera cannot tell it?
 
+## In the news: what does the robot actually do?
+
+[NBC News: China announces a humanoid robot for military use, December 4, 2026](https://www.youtube.com/watch?v=9GuQpwsdQU0). The report connects a military announcement to the competition over advanced robotics. As you watch, distinguish what is shown from what is claimed about deployment and human control. Then compare the report’s trade framing with the [equipment and export rules discussed on the accountability page](../discuss/robotics-and-accountability.md).
+
 ## A visual counterpoint: coordinated humanoid movement
 
 Unitree's own history describes its **WuBot** performance at the February 16, 2026 Spring Festival Gala, involving G1 and H2 humanoid robots. Its [official site](https://www.unitree.com/) and [company timeline](https://www.unitree.com/mobile/about/) provide a starting point for the performance and robot demonstrations.

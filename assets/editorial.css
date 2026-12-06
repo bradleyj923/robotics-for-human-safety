@@ -94,3 +94,36 @@
     transform: rotate(135deg);
   }
 }
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  margin: 1.25rem 0;
+  list-style: none;
+}
+.country-grid > li {
+  padding: 14px 16px;
+  border: 1px solid #c8dbe2;
+  border-radius: 12px;
+  background: #f4f8f9;
+}
+.country-grid h4 {
+  margin: 0 0 8px;
+  color: #21435b;
+}
+.country-grid dl { margin: 0; }
+.country-grid dt {
+  margin-top: 10px;
+  color: #00645e;
+  font-weight: 700;
+  font-size: .87rem;
+}
+.country-grid dd {
+  margin: 0;
+  font-size: .96rem;
+  line-height: 1.5;
+}
+@media (max-width: 640px) {
+  .country-grid { grid-template-columns: 1fr; }
+}

@@ -10,7 +10,15 @@ A robot gives people a way to look or act where it is dangerous to send someone.
 
 There is a reason to take on that responsibility. A route safely reopened can reconnect a town to school, work and medical care. A clinician who can see how a patient is doing in transit may be able to help sooner. To see whether a tool delivers those benefits, start with what people have actually tested and used.
 
-## What the evidence shows
+## What militaries are using and testing now
+
+- [Ukraine’s Ministry of Defence: ground robots on logistics and evacuation missions](https://mod.gov.ua/en/news/ukraine-ugv-missions-october-2026). **Reported field use.** The ministry counted 31,398 such missions in October 2026. Ground robots carried supplies and supported evacuation, taking over some trips that would otherwise expose people. The combined count gives a sense of scale. It does not tell us how many patients were evacuated or how their outcomes changed.
+- [Royal Navy: an autonomous squadron for an operational fleet](https://www.gov.uk/government/speeches/general-sir-gwyn-jenkins-addresses-the-international-sea-power-conference). **Reported commissioning.** In November 2026 the First Sea Lord reported the creation of the Royal Navy’s first autonomous squadron and discussed its uncrewed minehunting capability. That shows the Navy is organizing people and vessels around the technology. To know whether it makes a route safer, ask what authorities verified before reopening it.
+- [U.S. Central Command: reported use of uncrewed systems in strikes](https://www.dvidshub.net/news/printable/572331). **Reported offensive use.** In 2026 CENTCOM acknowledged using uncrewed aircraft and vessels in strike operations. The release establishes that the command reported their use. It does not establish independent civilian-harm findings or show that a machine decided when to use force.
+
+Remote control, autonomous movement and authority to use force are separate questions. A machine can navigate on its own while a person controls a decision about force. Even when a person approves an action, stale information or too little time to reconsider can make that oversight ineffective. On the offensive side, ask who can withhold force, what happens when communications fail, and who will investigate harm to civilians. A robotics team should be able to show evidence for those answers before anyone relies on the system.
+
+## Earlier examples and what they established
 
 - [UNDP: remotely operated mine-clearance equipment in Ukraine](https://www.undp.org/ukraine/press-releases/six-new-demining-machines-boost-ukraines-mine-clearance-efforts)
 
