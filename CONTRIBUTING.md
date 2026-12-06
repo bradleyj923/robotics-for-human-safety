@@ -11,6 +11,8 @@ Update the Markdown page **and** the matching section in `src/guide.html` when c
 | `stories/from-pass-to-position.md` | `story` |
 | `explore/real-world-robotics.md` | `rescue` |
 | `explore/healthcare-and-daily-life.md` | `care` |
+| `explore/military-robots-for-safety.md` | `military-safety` |
+| `discuss/robotics-and-accountability.md` | `accountability` |
 | `explore/new-frontiers.md` | `frontiers` |
 | `explore/factories-and-construction.md` | `industry` |
 | `explore/farms-and-food.md` | `farm` |
@@ -21,7 +23,7 @@ Update the Markdown page **and** the matching section in `src/guide.html` when c
 | `events/README.md` | `events` |
 | `SOURCES.md` | `sources` |
 
-The README is a landing page rather than an exact copy. Review its summaries, counts and curator information alongside the homepage sections `start`, `guide` and `curator`. Keep the four visual-guide source links in the README. If a new section is added, update both `PAGES` in the builder and `PAIRS` in the sync checker.
+The README is a landing page rather than an exact copy. Review its summaries, counts and curator information alongside the homepage sections `start`, `guide` and `curator`. Keep the four visual-guide source links in the README. If a new section is added, update `PAGES` and `GROUPS` in the builder and `PAIRS` in the sync checker. Mirror the navigation groups in the Markdown README.
 
 Present sources with the title/link first and a brief explanation beneath it. Distinguish deployed tools, research and design questions. Use original sources, verify the final links, and avoid em dashes in new prose.
 
@@ -43,7 +45,7 @@ Commit the source edits and regenerated pages together. `src/site-date.txt` is t
 
 The checks run on pull requests, read repository contents only, and do not deploy. They check:
 
-- Byte-for-byte freshness of the homepage, 12 section pages and sitemap, generated in a temporary directory.
+- Byte-for-byte freshness of the homepage, 14 section pages and sitemap, generated in a temporary directory.
 - External hyperlink parity within each mapped section, including reference-style Markdown links and HTML entities. Query parameters and fragments remain significant.
 - Presence of the visual-guide source links in the README.
 - Lex Fridman conversation counts against the actual guest ribbons.

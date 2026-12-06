@@ -11,17 +11,30 @@ This collection, curated by **[Bradley Shogren](https://bradleyshogren.com)**, b
 
 ## Choose your starting point
 
-| If you have… | Start here |
-|---|---|
-| **2 minutes** | [Visual conversation guide](downloads/robotics-real-world-safety-conversation-guide.pdf) |
-| **10 minutes** | [Five real-world examples and the next question](explore/real-world-robotics.md) |
-| **A good walk or commute** | [Six conversations with Lex Fridman](explore/listen-and-watch.md) |
-| **An idea you cannot stop thinking about** | [The firefighter-location story](stories/from-pass-to-position.md) |
-| **An interest in factories or building sites** | [Factories and construction: lights-out production and autonomous equipment](explore/factories-and-construction.md) |
-| **A field or a herd to look after** | [Farms and food: crops, field robots and dairy](explore/farms-and-food.md) |
-| **A robot that has to hit a target** | [A ball in the air: why throwing is a serious problem](explore/throwing-robots.md) |
-| **A group ready to discuss** | [A better-world design challenge](discuss/questions-and-shared-standards.md) |
-| **Interest in AI and physics** | [Luminary Physics AI DevDay, November 17](events/README.md) |
+[Two-minute visual conversation guide](downloads/robotics-real-world-safety-conversation-guide.pdf)
+
+### Protect people
+
+- [Rescue & response](explore/real-world-robotics.md)
+- [Health & daily life](explore/healthcare-and-daily-life.md)
+- [Military robots that protect people](explore/military-robots-for-safety.md)
+- [Who is accountable?](discuss/robotics-and-accountability.md)
+
+### Build and explore
+
+- [Space & surgery](explore/new-frontiers.md)
+- [Factories & construction](explore/factories-and-construction.md)
+- [Farms & food](explore/farms-and-food.md)
+- [Throwing robots](explore/throwing-robots.md)
+- [Learn from nature](explore/nature-and-curiosity.md)
+
+### Stories and resources
+
+- [Why it matters](stories/from-pass-to-position.md)
+- [Listen & watch (Six conversations with Lex Fridman and a robotics news roundup)](explore/listen-and-watch.md)
+- [Build a better future](discuss/questions-and-shared-standards.md)
+- [Events](events/README.md)
+- [Sources](SOURCES.md)
 
 ## Explore the visual guide's sources
 
@@ -64,7 +77,7 @@ A loud alarm matters. A precise location adds something different. A safe route,
 
 This is an independent educational collection, not an emergency-response manual or an endorsement by a school, public agency, interview guest or featured company. See [sources and editorial approach](SOURCES.md).
 
-*Collection updated November 2026. Event dates and examples are dated rather than silently treated as current forever.*
+*Collection updated December 2026. Event dates and examples are dated rather than silently treated as current forever.*
 
 ## About the curator
 
