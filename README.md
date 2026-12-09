@@ -1,6 +1,10 @@
 # Robotics for Human Safety
 ### Good questions. Real examples. People worth protecting.
 
+**[Open the visual site](https://bradleyj923.github.io/robotics-for-human-safety/)**
+
+Browse the illustrated guide by topic, or keep reading here for the text edition.
+
 ![From alert to assistance: a human-safety robotics pathway](assets/safety-pathway.svg)
 
 **What could a robot do before we ask a person to step into danger?**
