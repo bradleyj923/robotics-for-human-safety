@@ -61,4 +61,4 @@ These are modest guardrails, not proof that all prose matches or every external 
 - [ ] Included generated changes and checked the final links.
 - [ ] Described any intentional differences or remaining limitations.
 
-GitHub Pages settings and publication are outside these checks. A pull request is not approval to merge or change deployment settings.
+GitHub Pages settings and publication are outside these checks. **The AI that opened a pull request merges it itself** once the work is complete, checks are clean and there is no conflict (Brad, December 12, 2026 – replaces the earlier rule that a pull request is not approval to merge). It holds one open only when Brad has asked to review that item first, or when it conflicts with a standing order – then it raises it to him with a recommendation. A pull request is still not approval to change deployment or GitHub Pages settings.
