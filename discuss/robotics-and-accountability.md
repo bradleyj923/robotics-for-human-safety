@@ -121,6 +121,17 @@ Several countries build on the same factory applications or endorse the same pri
 
 Suppliers and alliances can change. Ask which safeguards should still apply across markets, even if two countries compete or restrict trade. A company could protect sensitive designs and still agree to report a safety failure in a format other operators recognize.
 
+## What do the limits protect, and what do they cost?
+
+In July 2026 the FCC [added foreign-produced advanced robotic devices to its Covered List](https://docs.fcc.gov/public/attachments/DA-26-786A1.pdf), which keeps new models from getting the authorization they need to be sold in the United States. The notice covers robots made in any foreign country, unless the Department of War approves them. It says networked robots could be used to collect data on Americans or be taken over remotely. In March 2026 Senators Tom Cotton, a Republican, and Chuck Schumer, a Democrat, [introduced a bill](https://www.cotton.senate.gov/news/press-releases/cotton-schumer-introduce-bipartisan-bill-to-protect-americans-data-from-foreign-adversaries/) to keep the federal government from buying or operating ground robots made by foreign adversaries, China in particular.
+
+The security concern deserves a serious answer. A robot with a network connection can do harm if the wrong person controls it. The limits have a cost too. Students and early-career teams can lose partners, parts and a shared way to test, and they are the ones who will live with these problems longest.
+
+Countries that compete can still agree on technical rules. In February 2026 an expert group at the International Telecommunication Union, whose members include the United States and China, [adopted draft requirements for 6G by consensus](https://www.itu.int/hub/2026/03/imt-2030-technical-requirements-for-the-6g-future/).
+
+- Which limits answer a risk you can name and test? Which mainly keep teams apart?
+- What could a student in Minneapolis and a student in Shenzhen still safely work on together?
+
 ## Group challenge: Find one safeguard rivals could share
 
 Put Saudi Arabia’s industrial inspection work next to Russia’s hazardous-facility prototype. Different robots can face the same problem: what should a machine do when it loses contact with its operator near people? The Saudi–Japanese research agreement shows one way to bring teams together. The Geneva conference shows a different opening: Iran was in the room as an observer even though governments still disagreed about what rules to adopt.
@@ -156,7 +167,7 @@ At the [December 3, 2026 Senate Banking hearing](https://www.banking.senate.gov/
 
 ## What would it mean to say “We tried”?
 
-In Werner Herzog and André Singer’s [documentary *Meeting Gorbachev*](https://thebulletin.org/2019/05/the-10-minute-interview-werner-herzog-on-meeting-gorbachev/), the former Soviet leader is asked how he wants to be remembered. He offers two words, «Мы старались», “We tried.”
+In Werner Herzog and André Singer’s [documentary *Meeting Gorbachev*](https://thebulletin.org/2019/05/the-10-minute-interview-werner-herzog-on-meeting-gorbachev/), the former Soviet leader is asked what should be written on his gravestone. He answers with two words he remembers from a friend’s, «Мы старались», “We tried.” Those words look back. For the future, Brad would use three: «Надо обязательно стараться», “We have to try.”
 
 If you choose to shape robotics, decide what those words would mean in your own work. In science, math or coding, test the assumption your system most depends on and make the results available to the people who need them. In business, ask what you can afford to maintain safely and which promises the evidence supports. In policy, invite people who will live with the consequences to help write the rules. If you choose defense work, ask whose safety is at stake, what decisions should stay with people, and what you would do if a system could no longer be safely controlled.
 
