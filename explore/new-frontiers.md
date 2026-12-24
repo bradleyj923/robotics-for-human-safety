@@ -54,6 +54,8 @@ The ITU's 2026 discussion of **IMT-2030**, the framework for 6G, includes reliab
 
 Ask what performance a particular task actually requires, then test the entire system. A network label does not by itself establish that a clinical or safety-critical application is ready.
 
+Shorter delays, more bandwidth and networks that can sense their surroundings could let machines act on their own in more places. The speed, depth and scale that would help a rescue team could also serve an attack. The time to ask who can stop a machine, and how, is while the standards are being written.
+
 **Your move:** Pick one task you care about, such as steering a robot arm or stopping a moving machine. Work out the longest delay it can tolerate and what must happen when the link drops. If you can state that number and defend it, you are ahead of most product announcements.
 
 ## Look for the transferable idea
