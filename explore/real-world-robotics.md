@@ -97,6 +97,19 @@ Squishy Robotics invites a different mental picture of a robot: not necessarily 
 
 Flashover is a dangerous transition in a compartment fire, when conditions can escalate rapidly. The promise of prediction is time to recognize danger and act, rather than a more detailed account after the event. That makes the quality and timing of a warning as important as the intelligence of the model.
 
+## 6. Find casualties, then help medics sort who needs help first
+
+**Evidence: competition test with simulated casualties.** In November 2026, the University of Maryland team RoboScout won the Systems competition at the DARPA Triage Challenge finals at Disaster City in College Station, Texas, and the $1.5 million grand prize. RoboScout paired custom drones with three Boston Dynamics Spot robot dogs, Apollo, Balto and Cairo, to locate simulated casualties, assess their injuries, and help human medics decide who to treat first.
+
+**What the test showed, and what it did not.** Reporting on the finals says RoboScout and its medics found every casualty placed on the course, while medics working alone found about half. That is a simulated disaster with trained role players, not a real mass-casualty event, and the robots were not hands-off: operators used manual control for nearly 40 percent of each run. The result supports a narrower claim: a mixed team of drones, ground robots and medics can search a dangerous area more completely than medics alone, while people still make the medical decisions.
+
+**Ask:** When robots can find more people than medics can treat at once, how should the system show uncertainty, revisit people whose condition may be worsening, and keep a human accountable for the order of care?
+
+- [DARPA: Triage Challenge finals winners](https://www.darpa.mil/news/2026/triage-finals-winners)
+  - The organizer's result: finals concluded November 13, 2026 at Disaster City, with RoboScout winning the Systems competition and $1.5 million.
+- [University of Maryland RoboScout: news](https://roboscout.umd.edu/news-2/)
+  - The team's own coverage list, including the drones and three Spot robot dogs used to find and assess disaster victims.
+
 ## Test every idea against the real world
 
 | Dimension | A better question |

@@ -10,7 +10,7 @@ Thank you to Lex Fridman for making room for these long, thoughtful conversation
 
 **Start here for:** what competition over advanced AI could mean for the people who build it and the societies that will live with it. In the December 1, 2026 episode, Fridman interviews Kokotajlo, an AI researcher who leads the AI Futures Project. They discuss possible futures and policy choices. Treat the timelines as scenarios to examine. [Episode page](https://lexfridman.com/daniel-kokotajlo) · [Official transcript and chapter list](https://lexfridman.com/daniel-kokotajlo-transcript)
 
-**Choose a chapter:** the U.S.–China AI race at **1:38:17**, revisable rules and verification at [**2:02:40**](https://www.youtube.com/watch?v=69lmLakvDdE&t=7360s), the “point of no return” scenario at **2:15:16**, AI war games at **2:28:20**, or the future of humanity at **3:10:56**. These times are for the video and transcript.
+**Choose a chapter:** the U.S.–China AI race at [**1:38:17**](https://www.youtube.com/watch?v=69lmLakvDdE&t=5897s), revisable rules and verification at [**2:02:40**](https://www.youtube.com/watch?v=69lmLakvDdE&t=7360s), the “point of no return” scenario at [**2:15:16**](https://www.youtube.com/watch?v=69lmLakvDdE&t=8116s), AI war games at [**2:28:20**](https://www.youtube.com/watch?v=69lmLakvDdE&t=8900s), or the future of humanity at [**3:10:56**](https://www.youtube.com/watch?v=69lmLakvDdE&t=11456s). These times are for the video and transcript.
 
 **Discuss:** Pick one scenario. What would you need to see before trusting its assumptions? What could competing teams agree to do now that would benefit people on both sides? Bring your answer to the [accountability discussion](../discuss/robotics-and-accountability.md).
 
@@ -22,31 +22,31 @@ Thank you to Lex Fridman for making room for these long, thoughtful conversation
 ### Ayanna Howard · Human-Robot Interaction and Safety-Critical Systems
 **Start here for:** safety, trust and robots that work with people. The episode explores assistive systems, extreme environments and ethical responsibility. [Ayanna Howard interview](https://lexfridman.com/ayanna-howard/)
 
-**Useful chapters:** safety-critical algorithms at **20:03**; human-robot interaction at **57:11**; trust at **1:02:38**.
+**Useful chapters:** safety-critical algorithms at [**20:03**](https://www.youtube.com/watch?v=J21-7AsUcgM&t=1203s); human-robot interaction at [**57:11**](https://www.youtube.com/watch?v=J21-7AsUcgM&t=3431s); trust at [**1:02:38**](https://www.youtube.com/watch?v=J21-7AsUcgM&t=3758s).
 
 **Discuss:** When should a person trust a machine, and what information would make that trust earned?
 
 ### Rodney Brooks · Robotics · Episode 217
 **Start here for:** the long view from a robotics pioneer and iRobot co-founder. [Rodney Brooks interview](https://lexfridman.com/rodney-brooks/)
 
-**Useful chapters:** first robots at **7:33**; believing in the impossible at **1:21:57**; advice for young people at **2:23:21**.
+**Useful chapters:** first robots at [**7:33**](https://www.youtube.com/watch?v=nre0QT9LN6w&t=453s); believing in the impossible at [**1:21:57**](https://www.youtube.com/watch?v=nre0QT9LN6w&t=4917s); advice for young people at [**2:23:21**](https://www.youtube.com/watch?v=nre0QT9LN6w&t=8601s).
 
 **Discuss:** How do you separate an ambitious research direction from an unrealistic timeline?
 
 ### Simone Giertz · Inventive Engineering and Design · Episode 372
 **Start here for:** creativity, imperfect prototypes and the pleasure of making something. The original episode title contains profanity. [Simone Giertz interview](https://lexfridman.com/simone-giertz/)
 
-**Useful chapters:** creative process at **46:05**; education at **52:53**; difficult projects at **58:27**.
+**Useful chapters:** creative process at [**46:05**](https://www.youtube.com/watch?v=OgIo36F6Fsg&t=2765s); education at [**52:53**](https://www.youtube.com/watch?v=OgIo36F6Fsg&t=3173s); difficult projects at [**58:27**](https://www.youtube.com/watch?v=OgIo36F6Fsg&t=3507s).
 
 **Try:** Build a deliberately simple prototype that teaches you something, even if it is not yet useful.
 
 ### Kate Darling · Social Robots, Ethics and Privacy · Episode 329
-**Start here for:** the human side of a machine that invites emotional attachment. The official outline connects the robot-animal analogy at **1:10:35**, data concerns at **1:23:38**, and robotics ethics at **2:09:36**. [Kate Darling interview](https://lexfridman.com/kate-darling-2/)
+**Start here for:** the human side of a machine that invites emotional attachment. The official outline connects the robot-animal analogy at [**1:10:35**](https://www.youtube.com/watch?v=ZFntEFXKDHM&t=4235s), data concerns at [**1:23:38**](https://www.youtube.com/watch?v=ZFntEFXKDHM&t=5018s), and robotics ethics at [**2:09:36**](https://www.youtube.com/watch?v=ZFntEFXKDHM&t=7776s). [Kate Darling interview](https://lexfridman.com/kate-darling-2/)
 
 **Our takeaway:** Appearance and behavior can change how people relate to a device. That makes privacy and consent part of the product, not a policy added afterward. Bring this conversation to the companion-robot and familiar-voice questions above. What would an honest relationship with a machine look like?
 
 ### Russ Tedrake · Control, Dynamics and Touch · Episode 114
-**Start here for:** the physical intelligence behind a convincing demonstration. Explore passive dynamic walking at **04:29**, simulation at **1:47:00**, home robotics at **2:00:33**, and touch at **2:20:42**. [Russ Tedrake interview](https://lexfridman.com/russ-tedrake/)
+**Start here for:** the physical intelligence behind a convincing demonstration. Explore passive dynamic walking at [**04:29**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=269s), simulation at [**1:47:00**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=6420s), home robotics at [**2:00:33**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=7233s), and touch at [**2:20:42**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=8442s). [Russ Tedrake interview](https://lexfridman.com/russ-tedrake/)
 
 **Our takeaway:** Moving through a home means interacting with an uncertain physical world. Pair the walking discussion with exoskeletons and the touch discussion with an assistive gripper. What can a robot learn from contact that a camera cannot tell it?
 
