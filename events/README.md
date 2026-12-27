@@ -12,7 +12,7 @@ Workshops, research presentations and industry exhibits bring together people wo
 
 **April 28–May 1, 2027 · Houston, Texas, US**
 
-Teams come together for the international finale of the youth robotics competition season. Qualification varies by program. FIRST will post visitor details on the event page.
+Teams come together for the international finale of the youth robotics competition season. Qualification varies by program. See the event page for the posted schedule: competitions run April 29–May 1, with the Innovation Faire, conference sessions and Block Party April 28–30.
 
 ### [Robotics Summit & Expo](https://www.roboticssummit.com/faq/)
 
@@ -28,7 +28,7 @@ A conference and expo for people who design and build robotics systems. The orga
 
 Fill out Luminary’s form to watch the keynote and technical sessions. The sessions cover data, model architectures and trust in physics AI. For a robotics connection, pick a session and ask how its approach to modeling the physical world might change the way engineers test a robot.
 
-*Event details checked December 6, 2026.*
+*Event details checked December 26, 2026.*
 
 ## Suggest a future event
 

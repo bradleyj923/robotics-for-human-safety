@@ -15,26 +15,26 @@ This collection is Bradley Shogren's exploration of robotics for human safety, g
   Turn a broad goal such as “a useful rescue robot” into capabilities that can be tested and compared.
 - [NIST: first-responder location, 2026](https://www.nist.gov/blogs/taking-measure/how-thousands-tiny-dots-can-save-first-responders-lives)
   See why responder location is a whole-system challenge rather than a single-coordinate problem.
-- [NIST: infrastructure-free firefighter localization](https://www.nist.gov/ctl/pscr/infrastructure-free-localization-system-firefighters)
+- [NIST: infrastructure-free firefighter localization, 2019 project](https://www.nist.gov/ctl/pscr/infrastructure-free-localization-system-firefighters)
   Explore how complementary sensors can help when satellite positioning is not enough.
 - [U.S. Coast Guard: 2001 GPS performance standard](https://www.navcen.uscg.gov/sites/default/files/pdf/gps/geninfo/2001SPSPerformanceStandardFINAL.pdf)
   A historical anchor for separating the capabilities GPS already had from the difficulties of reliable indoor use.
 - [National Park Service: Mount Rainier memorial](https://www.nps.gov/mora/learn/news/in-memory.htm)
   Remember the people behind the rescue questions, with the park service’s record of those lost.
-- [LAFD: Thermite RS3](https://lafd.org/news/lafd-debuts-rs3-first-robotic-firefighting-vehicle-united-states)
+- [LAFD: Thermite RS3, 2020 debut](https://lafd.org/news/lafd-debuts-rs3-first-robotic-firefighting-vehicle-united-states)
   See a concrete example of keeping human judgment while moving the operator away from a hazardous position.
 - [AED drone-delivery clinical study](https://pubmed.ncbi.nlm.nih.gov/38000871/)
   Follow an intervention from airborne equipment to real-world use and clinical evaluation.
 - [NASA: Squishy Robotics](https://www.nasa.gov/technology/tech-transfer-spinoffs/nasa-developed-spherical-robots-to-the-rescue/)
   Consider how a robot’s shape and resilience can enable useful sensing without sending a person first.
-- [NIST: AI flashover research](https://www.nist.gov/news-events/news/2022/08/ai-may-come-rescue-future-firefighters)
+- [NIST: AI flashover research, 2022 study](https://www.nist.gov/news-events/news/2022/08/ai-may-come-rescue-future-firefighters)
   Explore how interpreting sensor data might create useful warning time rather than merely record a hazard.
 - [Lex Fridman podcast archive](https://lexfridman.com/podcast/)
   Find the original conversations and give the interviewer and guests the credit and attention their work deserves.
 - [Luminary Physics AI DevDay](https://luminary.ai/devday/)
   Explore the connection between models of the physical world and engineering decisions.
-- [Unitree company timeline](https://www.unitree.com/mobile/about/)
-  Use a coordinated performance as a starting point for questions about control, timing and the difference between demonstrations and field conditions.
+- [Unitree company about page](https://www.unitree.com/mobile/about/)
+  Company self-description. Use a coordinated performance as a starting point for questions about control, timing and the difference between demonstrations and field conditions.
 
 ## Corrections and contributions
 
