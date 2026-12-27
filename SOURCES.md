@@ -29,6 +29,8 @@ This collection is Bradley Shogren's exploration of robotics for human safety, g
   Consider how a robot’s shape and resilience can enable useful sensing without sending a person first.
 - [NIST: AI flashover research](https://www.nist.gov/news-events/news/2022/08/ai-may-come-rescue-future-firefighters)
   Explore how interpreting sensor data might create useful warning time rather than merely record a hazard.
+- [DARPA: Triage Challenge finals winners](https://www.darpa.mil/news/2026/triage-finals-winners)
+  Organizer result for the November 2026 finals at Disaster City. Supports the date, place, winner and prize. Casualty-found and manual-control figures come from finals reporting and are labeled as simulated in the guide text.
 - [Lex Fridman podcast archive](https://lexfridman.com/podcast/)
   Find the original conversations and give the interviewer and guests the credit and attention their work deserves.
 - [Luminary Physics AI DevDay](https://luminary.ai/devday/)
