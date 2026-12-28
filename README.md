@@ -13,6 +13,8 @@ A firefighter searching a smoke-filled building. A ranger climbing toward an inj
 
 This collection, curated by **[Bradley Shogren](https://bradleyshogren.com)**, brings together rescue stories, engineering examples and conversations with people building the future. It is for curious students, educators, responders, engineers and anyone who wants to turn “What if?” into a better question.
 
+**What's new:** eight long interviews about robots, each cut down to [one page with short clips](explore/listen-and-watch.md). [See all updates](WHATS-NEW.md)
+
 ## Choose your starting point
 
 [Two-minute visual conversation guide](downloads/robotics-real-world-safety-conversation-guide.pdf)
@@ -46,7 +48,6 @@ This collection, curated by **[Bradley Shogren](https://bradleyshogren.com)**, b
   - [One-page takeaway: Daniel Kokotajlo on guessing the future](explore/talks/daniel-kokotajlo.md)
 - [Build a better future](discuss/questions-and-shared-standards.md)
 - [Events](events/README.md)
-- [What's new](WHATS-NEW.md)
 - [Sources](SOURCES.md)
 
 ## Explore the visual guide's sources

@@ -70,7 +70,9 @@ TALKS = [
     ("talk-daniel-kokotajlo", "talk-daniel-kokotajlo.html", "Daniel Kokotajlo on guessing the future",
      "A one-page takeaway: a forecaster on writing down your guesses, playing war games and checking a promise. Five short clips and something to try."),
 ]
-GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('whats-new', '✚'), ('sources', '☷')])]
+GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('sources', '☷')])]
+# Shown at the top of the home page and in the menu instead of as a tile.
+TOP_PAGES = ["whats-new"]
 HOME_SECTIONS = ["start", "guide", "curator"]
 EDITORIAL_CSS_PAGES = {
     "military-robots-for-safety.html", "robotics-and-accountability.html", "events.html", "listen-and-watch.html",
@@ -87,6 +89,9 @@ EXTRA_CSS = '\n.section-menu{padding-top:26px}.group{--ink:#06645e;--tint:#e8f6f
     ".pager{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;margin:26px 0 0;"
     "padding-top:14px;border-top:1px solid #dbe5e9;font-size:14px}"
     ".pager a{white-space:normal}"
+    ".latest-box{padding:20px clamp(18px,4vw,48px);background:#e8f6f1;border-color:#add7c8}"
+    ".latest-box h2{font-size:20px;margin:0 0 6px;text-wrap:balance}.latest-box p{margin:0 0 6px}.latest-box p:last-child{margin:0}"
+    "@media(max-width:400px){nav .inner{column-gap:10px}nav{padding-left:12px;padding-right:12px}}"
     "nav a[aria-current=page]{text-decoration:underline;text-underline-offset:5px}"
     "header .eyebrow a{color:inherit;text-decoration:none;font-size:inherit;display:inline}"
     "header.sub{padding-top:30px;padding-bottom:26px}"
@@ -162,6 +167,8 @@ def main():
         out.append('<a href="%s">All sections</a>' % ("#sections" if this_file == "index.html" else "./#sections"))
         out.append('<a href="listen-and-watch.html"%s>Listen &amp; watch</a>' %
                    (' aria-current="page"' if this_file == "listen-and-watch.html" else ""))
+        out.append('<a href="whats-new.html"%s>What\'s new</a>' %
+                   (' aria-current="page"' if this_file == "whats-new.html" else ""))
         out.append("</div></nav>")
         return "".join(out)
 
@@ -192,7 +199,7 @@ def main():
            '<p>Find a topic, read one example and bring back a question.</p>']
     routes = {sid: (fname, label, desc) for sid, fname, label, desc in PAGES}
     grouped = [sid for _, _, items in GROUPS for sid, _ in items]
-    assert sorted(grouped) == sorted(routes), "Each topic needs exactly one navigation group"
+    assert sorted(grouped + TOP_PAGES) == sorted(routes), "Each topic needs exactly one navigation group"
     for key, title, items in GROUPS:
         hub.append(f'<div class="group {key}"><h3>{title}</h3><div class="tile-grid">')
         for sid, icon in items:
@@ -208,7 +215,16 @@ def main():
     script = ("<script>(function(){var m=%s;function go(){var h=location.hash.slice(1);"
               "if(m[h]){location.replace(m[h]);}}go();window.addEventListener('hashchange',go);})();</script>") % (
         "{" + ",".join('"%s":"%s"' % kv for kv in sorted(redirect.items())) + "}")
-    home_body = "".join(hub) + intro + relink(sections["start"], "index.html") + relink(sections["guide"], "index.html") + relink(sections["curator"], "index.html")
+    # The box above the topic tiles shows the newest date on the What's new page
+    # and the one-line summary (class "latest") written directly under it.
+    newest = re.search(r'<h3>([^<]+)</h3>\s*<p class="latest">(.*?)</p>\s*<ul>', sections["whats-new"])
+    first_date = re.search(r"<h3>([^<]+)</h3>", sections["whats-new"]).group(1)
+    assert newest and newest.group(1) == first_date, (
+        'The newest date on What\'s new needs a one-line <p class="latest"> summary under it')
+    latest = ('<section class="latest-box" id="latest"><h2>What\'s new · %s</h2><p>%s</p>'
+              '<p><a href="whats-new.html">See all updates</a></p></section>') % (
+        first_date, relink(newest.group(2), "index.html"))
+    home_body = latest + "".join(hub) + intro + relink(sections["start"], "index.html") + relink(sections["guide"], "index.html") + relink(sections["curator"], "index.html")
     home = page("index.html", SITE, HOME_DESC, header, home_body)
     home = home.replace("</body>", script + "</body>")
     write("index.html", home)
