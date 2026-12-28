@@ -9,6 +9,7 @@ New additions and substantive updates to this collection, newest first. Small ty
 - **First one-page takeaway:** [Sergey Levine on robots that learn](explore/talks/sergey-levine.md), with five short clips, on [Listen & watch](explore/listen-and-watch.md).
 - **Second one-page takeaway:** [Marc Raibert on robots that fall](explore/talks/marc-raibert.md). The list on Listen & watch is now called News you can use.
 - **Third one-page takeaway:** [Ayanna Howard on trusting robots](explore/talks/ayanna-howard.md).
+- **Five more one-page takeaways:** [Simone Giertz](explore/talks/simone-giertz.md) · [Rodney Brooks](explore/talks/rodney-brooks.md) · [Kate Darling](explore/talks/kate-darling.md) · [Russ Tedrake](explore/talks/russ-tedrake.md) · [Daniel Kokotajlo](explore/talks/daniel-kokotajlo.md).
 
 ## December 27, 2026
 

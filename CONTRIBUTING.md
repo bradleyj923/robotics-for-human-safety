@@ -21,6 +21,11 @@ Update the Markdown page **and** the matching section in `src/guide.html` when c
 | `explore/talks/sergey-levine.md` | `talk-sergey-levine` |
 | `explore/talks/marc-raibert.md` | `talk-marc-raibert` |
 | `explore/talks/ayanna-howard.md` | `talk-ayanna-howard` |
+| `explore/talks/simone-giertz.md` | `talk-simone-giertz` |
+| `explore/talks/rodney-brooks.md` | `talk-rodney-brooks` |
+| `explore/talks/kate-darling.md` | `talk-kate-darling` |
+| `explore/talks/russ-tedrake.md` | `talk-russ-tedrake` |
+| `explore/talks/daniel-kokotajlo.md` | `talk-daniel-kokotajlo` |
 | `explore/nature-and-curiosity.md` | `nature` |
 | `discuss/questions-and-shared-standards.md` | `future` |
 | `events/README.md` | `events` |

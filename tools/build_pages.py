@@ -59,6 +59,16 @@ TALKS = [
      "A one-page takeaway: the founder of Boston Dynamics, 109 tries, five short clips and something to try."),
     ("talk-ayanna-howard", "talk-ayanna-howard.html", "Ayanna Howard on trusting robots",
      "A one-page takeaway: would you follow a robot out of a burning building? Five short clips and something to try."),
+    ("talk-simone-giertz", "talk-simone-giertz.html", "Simone Giertz on robots that flop",
+     "A one-page takeaway: an inventor who got famous for machines that make a mess. Five short clips and something to build."),
+    ("talk-rodney-brooks", "talk-rodney-brooks.html", "Rodney Brooks on hard and easy",
+     "A one-page takeaway: the co-founder of the company behind the Roomba on what is really hard. Five short clips and something to try."),
+    ("talk-kate-darling", "talk-kate-darling.html", "Kate Darling on robots as animals",
+     "A one-page takeaway: a robot researcher on grocery store robots, pigeons and falling for a machine. Five short clips and something to try."),
+    ("talk-russ-tedrake", "talk-russ-tedrake.html", "Russ Tedrake on letting go",
+     "A one-page takeaway: an MIT robot builder on walking downhill, falling out of a car and picking up an egg. Five short clips and something to try."),
+    ("talk-daniel-kokotajlo", "talk-daniel-kokotajlo.html", "Daniel Kokotajlo on guessing the future",
+     "A one-page takeaway: a forecaster on writing down your guesses, playing war games and checking a promise. Five short clips and something to try."),
 ]
 GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('whats-new', '✚'), ('sources', '☷')])]
 HOME_SECTIONS = ["start", "guide", "curator"]
