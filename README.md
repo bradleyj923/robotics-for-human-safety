@@ -38,6 +38,7 @@ This collection, curated by **[Bradley Shogren](https://bradleyshogren.com)**, b
 - [Listen & watch (Seven conversations with Lex Fridman and a robotics news roundup)](explore/listen-and-watch.md)
 - [Build a better future](discuss/questions-and-shared-standards.md)
 - [Events](events/README.md)
+- [What's new](WHATS-NEW.md)
 - [Sources](SOURCES.md)
 
 ## Explore the visual guide's sources

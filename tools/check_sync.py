@@ -25,6 +25,7 @@ PAIRS = {
     'nature': 'explore/nature-and-curiosity.md',
     'future': 'discuss/questions-and-shared-standards.md',
     'events': 'events/README.md',
+    'whats-new': 'WHATS-NEW.md',
     'sources': 'SOURCES.md',
 }
 
