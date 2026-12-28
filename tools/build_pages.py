@@ -57,6 +57,8 @@ TALKS = [
      "A one-page takeaway of a 71-minute interview: who he is, his main points, five short clips and what to think about."),
     ("talk-marc-raibert", "talk-marc-raibert.html", "Marc Raibert on robots that fall",
      "A one-page takeaway: the founder of Boston Dynamics, 109 tries, five short clips and something to try."),
+    ("talk-ayanna-howard", "talk-ayanna-howard.html", "Ayanna Howard on trusting robots",
+     "A one-page takeaway: would you follow a robot out of a burning building? Five short clips and something to try."),
 ]
 GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('whats-new', '✚'), ('sources', '☷')])]
 HOME_SECTIONS = ["start", "guide", "curator"]

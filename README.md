@@ -38,6 +38,7 @@ This collection, curated by **[Bradley Shogren](https://bradleyshogren.com)**, b
 - [Listen & watch (Seven conversations with Lex Fridman and a robotics news roundup)](explore/listen-and-watch.md)
   - [One-page takeaway: Sergey Levine on robots that learn](explore/talks/sergey-levine.md)
   - [One-page takeaway: Marc Raibert on robots that fall](explore/talks/marc-raibert.md)
+  - [One-page takeaway: Ayanna Howard on trusting robots](explore/talks/ayanna-howard.md)
 - [Build a better future](discuss/questions-and-shared-standards.md)
 - [Events](events/README.md)
 - [What's new](WHATS-NEW.md)
