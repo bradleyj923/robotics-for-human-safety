@@ -6,6 +6,8 @@ New additions and substantive updates to this collection, newest first. Small ty
 
 ## December 28, 2026
 
+Eight long interviews about robots, each cut down to [one page with short clips](explore/listen-and-watch.md).
+
 - **First one-page takeaway:** [Sergey Levine on robots that learn](explore/talks/sergey-levine.md), with five short clips, on [Listen & watch](explore/listen-and-watch.md).
 - **Second one-page takeaway:** [Marc Raibert on robots that fall](explore/talks/marc-raibert.md). The list on Listen & watch is now called News you can use.
 - **Third one-page takeaway:** [Ayanna Howard on trusting robots](explore/talks/ayanna-howard.md).
