@@ -9,6 +9,21 @@ One conversation per page: who is speaking, the main points, short clips, and wh
 [**Sergey Levine on robots that learn**](talks/sergey-levine.md)
 Dwarkesh Podcast, December 22, 2026. A Berkeley professor and robotics founder on why the hard part is what goes wrong. Six minutes of clips from a 71-minute interview.
 
+[**Simone Giertz on robots that flop**](talks/simone-giertz.md)
+Lex Fridman Podcast, April 16, 2023. An inventor who got famous for machines that make a mess, and what failing taught her. Four minutes of clips.
+
+[**Rodney Brooks on hard and easy**](talks/rodney-brooks.md)
+Lex Fridman Podcast, September 3, 2021. The co-founder of the company behind the Roomba on why easy things are hard for robots. Six minutes of clips.
+
+[**Kate Darling on robots as animals**](talks/kate-darling.md)
+Lex Fridman Podcast, October 15, 2022. A robot researcher on why we love some robots and can’t stand others. Four minutes of clips.
+
+[**Russ Tedrake on letting go**](talks/russ-tedrake.md)
+Lex Fridman Podcast, August 9, 2020. An MIT robot builder on letting gravity do the work, and the day his robot fell out of a car. Three and a half minutes of clips.
+
+[**Daniel Kokotajlo on guessing the future**](talks/daniel-kokotajlo.md)
+Lex Fridman Podcast, December 1, 2026. A forecaster on writing down your guesses, playing war games and learning from what you got wrong. Six minutes of clips.
+
 [**Ayanna Howard on trusting robots**](talks/ayanna-howard.md)
 Lex Fridman Podcast, January 17, 2020. A robot builder on why we trust robots, and when we trust them too much. Five minutes of clips.
 
@@ -21,7 +36,7 @@ Thank you to Lex Fridman for making room for these long, thoughtful conversation
 
 ### Daniel Kokotajlo · Threat of Superintelligent AI and the Future of Human Civilization · Episode 506
 
-**Start here for:** what competition over advanced AI could mean for the people who build it and the societies that will live with it. In the December 1, 2026 episode, Fridman interviews Kokotajlo, an AI researcher who leads the AI Futures Project. They discuss possible futures and policy choices. Treat the timelines as scenarios to examine. [Episode page](https://lexfridman.com/daniel-kokotajlo) · [Official transcript and chapter list](https://lexfridman.com/daniel-kokotajlo-transcript)
+**Start here for:** what competition over advanced AI could mean for the people who build it and the societies that will live with it. In the December 1, 2026 episode, Fridman interviews Kokotajlo, an AI researcher who leads the AI Futures Project. They discuss possible futures and policy choices. Treat the timelines as scenarios to examine. [Episode page](https://lexfridman.com/daniel-kokotajlo) · [Official transcript and chapter list](https://lexfridman.com/daniel-kokotajlo-transcript) · [Our one-page takeaway](talks/daniel-kokotajlo.md)
 
 **Choose a chapter:** the U.S.–China AI race at [**1:38:17**](https://www.youtube.com/watch?v=69lmLakvDdE&t=5897s), revisable rules and verification at [**2:02:40**](https://www.youtube.com/watch?v=69lmLakvDdE&t=7360s), the “point of no return” scenario at [**2:15:16**](https://www.youtube.com/watch?v=69lmLakvDdE&t=8116s), AI war games at [**2:28:20**](https://www.youtube.com/watch?v=69lmLakvDdE&t=8900s), or the future of humanity at [**3:10:56**](https://www.youtube.com/watch?v=69lmLakvDdE&t=11456s). These times are for the video and transcript.
 
@@ -40,26 +55,26 @@ Thank you to Lex Fridman for making room for these long, thoughtful conversation
 **Discuss:** When should a person trust a machine, and what information would make that trust earned?
 
 ### Rodney Brooks · Robotics · Episode 217
-**Start here for:** the long view from a robotics pioneer and iRobot co-founder. [Rodney Brooks interview](https://lexfridman.com/rodney-brooks/)
+**Start here for:** the long view from a robotics pioneer and iRobot co-founder. [Rodney Brooks interview](https://lexfridman.com/rodney-brooks/) · [Our one-page takeaway](talks/rodney-brooks.md)
 
 **Useful chapters:** first robots at [**7:33**](https://www.youtube.com/watch?v=nre0QT9LN6w&t=453s); believing in the impossible at [**1:21:57**](https://www.youtube.com/watch?v=nre0QT9LN6w&t=4917s); advice for young people at [**2:23:21**](https://www.youtube.com/watch?v=nre0QT9LN6w&t=8601s).
 
 **Discuss:** How do you separate an ambitious research direction from an unrealistic timeline?
 
 ### Simone Giertz · Inventive Engineering and Design · Episode 372
-**Start here for:** creativity, imperfect prototypes and the pleasure of making something. The original episode title contains profanity. [Simone Giertz interview](https://lexfridman.com/simone-giertz/)
+**Start here for:** creativity, imperfect prototypes and the pleasure of making something. The original episode title contains profanity. [Simone Giertz interview](https://lexfridman.com/simone-giertz/) · [Our one-page takeaway](talks/simone-giertz.md)
 
 **Useful chapters:** creative process at [**46:05**](https://www.youtube.com/watch?v=OgIo36F6Fsg&t=2765s); education at [**52:53**](https://www.youtube.com/watch?v=OgIo36F6Fsg&t=3173s); difficult projects at [**58:27**](https://www.youtube.com/watch?v=OgIo36F6Fsg&t=3507s).
 
 **Try:** Build a deliberately simple prototype that teaches you something, even if it is not yet useful.
 
 ### Kate Darling · Social Robots, Ethics and Privacy · Episode 329
-**Start here for:** the human side of a machine that invites emotional attachment. The official outline connects the robot-animal analogy at [**1:10:35**](https://www.youtube.com/watch?v=ZFntEFXKDHM&t=4235s), data concerns at [**1:23:38**](https://www.youtube.com/watch?v=ZFntEFXKDHM&t=5018s), and robotics ethics at [**2:09:36**](https://www.youtube.com/watch?v=ZFntEFXKDHM&t=7776s). [Kate Darling interview](https://lexfridman.com/kate-darling-2/)
+**Start here for:** the human side of a machine that invites emotional attachment. The official outline connects the robot-animal analogy at [**1:10:35**](https://www.youtube.com/watch?v=ZFntEFXKDHM&t=4235s), data concerns at [**1:23:38**](https://www.youtube.com/watch?v=ZFntEFXKDHM&t=5018s), and robotics ethics at [**2:09:36**](https://www.youtube.com/watch?v=ZFntEFXKDHM&t=7776s). [Kate Darling interview](https://lexfridman.com/kate-darling-2/) · [Our one-page takeaway](talks/kate-darling.md)
 
 **Our takeaway:** Appearance and behavior can change how people relate to a device. That makes privacy and consent part of the product, not a policy added afterward. Bring this conversation to the companion-robot and familiar-voice questions above. What would an honest relationship with a machine look like?
 
 ### Russ Tedrake · Control, Dynamics and Touch · Episode 114
-**Start here for:** the physical intelligence behind a convincing demonstration. Explore passive dynamic walking at [**04:29**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=269s), simulation at [**1:47:00**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=6420s), home robotics at [**2:00:33**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=7233s), and touch at [**2:20:42**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=8442s). [Russ Tedrake interview](https://lexfridman.com/russ-tedrake/)
+**Start here for:** the physical intelligence behind a convincing demonstration. Explore passive dynamic walking at [**04:29**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=269s), simulation at [**1:47:00**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=6420s), home robotics at [**2:00:33**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=7233s), and touch at [**2:20:42**](https://www.youtube.com/watch?v=A22Ej6kb2wo&t=8442s). [Russ Tedrake interview](https://lexfridman.com/russ-tedrake/) · [Our one-page takeaway](talks/russ-tedrake.md)
 
 **Our takeaway:** Moving through a home means interacting with an uncertain physical world. Pair the walking discussion with exoskeletons and the touch discussion with an assistive gripper. What can a robot learn from contact that a camera cannot tell it?
 
