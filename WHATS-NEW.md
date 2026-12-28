@@ -7,6 +7,7 @@ New additions and substantive updates to this collection, newest first. Small ty
 ## December 28, 2026
 
 - **First one-page takeaway:** [Sergey Levine on robots that learn](explore/talks/sergey-levine.md), with five short clips, on [Listen & watch](explore/listen-and-watch.md).
+- **Second one-page takeaway:** [Marc Raibert on robots that fall](explore/talks/marc-raibert.md). The list on Listen & watch is now called News you can use.
 
 ## December 27, 2026
 

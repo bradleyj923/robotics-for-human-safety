@@ -37,6 +37,7 @@ This collection, curated by **[Bradley Shogren](https://bradleyshogren.com)**, b
 - [Why it matters](stories/from-pass-to-position.md)
 - [Listen & watch (Seven conversations with Lex Fridman and a robotics news roundup)](explore/listen-and-watch.md)
   - [One-page takeaway: Sergey Levine on robots that learn](explore/talks/sergey-levine.md)
+  - [One-page takeaway: Marc Raibert on robots that fall](explore/talks/marc-raibert.md)
 - [Build a better future](discuss/questions-and-shared-standards.md)
 - [Events](events/README.md)
 - [What's new](WHATS-NEW.md)
