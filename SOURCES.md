@@ -31,6 +31,12 @@ This collection is Bradley Shogren's exploration of robotics for human safety, g
   Explore how interpreting sensor data might create useful warning time rather than merely record a hazard.
 - [DARPA: Triage Challenge finals winners](https://www.darpa.mil/news/2026/triage-finals-winners)
   Organizer result for the November 2026 finals at Disaster City. Supports the date, place, winner and prize. Casualty-found and manual-control figures come from finals reporting and are labeled as simulated in the guide text.
+- [Associated Press: ground robot evacuation in the Kharkiv region, December 2026](https://www.tricityrecordnm.com/articles/associated-press-new-mexico/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village/)
+  Firsthand reporting of a real evacuation, watched from the command post. The robots were remotely piloted by soldiers, not autonomous, and hundreds of evacuation requests remained pending.
+- [Money Today: Pungdeong rescue drone demonstration, Seoul, December 2026](https://www.mt.co.kr/en/tech/2026/12/24/2026122415292715250)
+  Report of a controlled demonstration with a dummy, not a real rescue. Accuracy figures are the project team's; regular service was planned for February 2027.
+- [IMO: MSC 112 meeting summary, December 2026](https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-112-meeting-summary.aspx)
+  Primary source for the autonomous-ship code experience-building phase and the optional two-way distress beacon standards. The code is non-mandatory and the beacon service optional; effect depends on adoption.
 - [Lex Fridman podcast archive](https://lexfridman.com/podcast/)
   Find the original conversations and give the interviewer and guests the credit and attention their work deserves.
 - [Luminary Physics AI DevDay](https://luminary.ai/devday/)

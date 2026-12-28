@@ -13,6 +13,9 @@ Eight long interviews about robots, each cut down to [one page with short clips]
 - **Third one-page takeaway:** [Ayanna Howard on trusting robots](explore/talks/ayanna-howard.md).
 - **Kate Darling privacy and ethics clips added** to her [one-page takeaway](explore/talks/kate-darling.md): privacy, data concerns, and ethics in robotics, with a new main point on privacy as a safety issue.
 - **Five more one-page takeaways:** [Simone Giertz](explore/talks/simone-giertz.md) · [Rodney Brooks](explore/talks/rodney-brooks.md) · [Kate Darling](explore/talks/kate-darling.md) · [Russ Tedrake](explore/talks/russ-tedrake.md) · [Daniel Kokotajlo](explore/talks/daniel-kokotajlo.md).
+- **Ground robot evacuation added** to [Rescue & response](explore/real-world-robotics.md) as example 7. On Christmas Eve, two remotely piloted ground robots carried four civilians and their belongings out of a front-line village in Ukraine's Kharkiv region, on a trip too dangerous for people to make.
+- **Pungdeong rescue system added** to [Rescue & response](explore/real-world-robotics.md). In Seoul, bridge sensors that hear a splash can summon a drone with a lifebuoy while a human operator decides on the drop. Demonstrated with a dummy on December 24, 2026; regular service planned for February 2027.
+- **Shared rules for autonomous ships added** to [Build a better future](discuss/questions-and-shared-standards.md). The IMO endorsed an experience-building phase for its autonomous-ship safety code and adopted optional two-way distress beacon standards, a Mutually Assured Prosperity example of countries agreeing common safety rules.
 
 ## December 27, 2026
 

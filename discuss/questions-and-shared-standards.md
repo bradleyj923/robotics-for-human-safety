@@ -25,6 +25,17 @@ A fire, earthquake or cardiac arrest does not respect national boundaries. Which
 ### 2. Trust that can be tested
 Would a common test course for smoke, rubble, stairs and weak communications make it easier to compare machines from different countries? [NIST's response-robot work](https://www.nist.gov/programs-projects/performance-emergency-response-robots) illustrates how missions can be translated into measurable capabilities.
 
+### A working example: rules for ships with no one aboard
+
+**Evidence: international standards work, partly adopted, partly still voluntary.** At its December 14 to 18, 2026 session in London, the International Maritime Organization endorsed an experience-building phase for its non-mandatory safety code for maritime autonomous surface ships. Countries and industry will report how the code works in practice, in areas such as remote operator competence, human oversight and accountability, before mandatory requirements are written. The agreed road map envisages a mandatory code adopted in 2030 and in force in 2032. At the same session, the IMO adopted revised standards for float-free distress beacons, adding an optional two-way service: people in distress can exchange predefined messages with rescue coordination centres, so rescuers learn more about the situation before they arrive.
+
+**Why this is Mutually Assured Prosperity in practice.** No country gains by having its autonomous ships follow rules nobody else recognizes, and every country's rescuers gain when a distress beacon can answer back in a format they all understand. Shared standards are a win that does not require anyone to lose. The honest caveat is timing and uptake: the autonomous-ship code is still non-mandatory, the beacon two-way service is optional, and the real-world effect depends on how many countries and ship operators actually adopt them, and how the experience-building phase changes the final rules.
+
+**Ask:** What should a remote operator of an autonomous ship have to prove, and to whom? When a distress beacon can send and receive, which messages matter most in the first hour, and who decides the list?
+
+- [IMO: Maritime Safety Committee, 112th session, December 14 to 18, 2026](https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-112-meeting-summary.aspx)
+  - The IMO's own meeting summary. Supports the experience-building phase for the non-mandatory autonomous-ship code, the 2030 and 2032 road map dates, and the optional two-way distress beacon service.
+
 ### 3. Useful cooperation without blind trust
 How could a public-safety organization evaluate cybersecurity, software updates, data access, repairability and supplier reliability consistently? What should be demonstrated rather than assumed, regardless of a vendor's nationality?
 
