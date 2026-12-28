@@ -55,6 +55,8 @@ PAGES = [
 TALKS = [
     ("talk-sergey-levine", "talk-sergey-levine.html", "Sergey Levine on robots that learn",
      "A one-page takeaway of a 71-minute interview: who he is, his main points, five short clips and what to think about."),
+    ("talk-marc-raibert", "talk-marc-raibert.html", "Marc Raibert on robots that fall",
+     "A one-page takeaway: the founder of Boston Dynamics, 109 tries, five short clips and something to try."),
 ]
 GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('whats-new', '✚'), ('sources', '☷')])]
 HOME_SECTIONS = ["start", "guide", "curator"]
@@ -220,13 +222,14 @@ def main():
         pager = ('<div class="pager"><a href="listen-and-watch.html">← Listen &amp; watch</a>'
                  '<a href="./#sections">All sections</a></div>')
         body = relink(sections[sid], fname).replace("</section>", pager + "</section>")
+        body += '<script src="assets/talks.js"></script>'
         write(fname, page(fname, "%s – %s" % (label, SITE), desc, sub_header, body))
 
     # ---- sitemap
     urls = [BASE] + [BASE + p[1] for p in PAGES + TALKS]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join("  <url><loc>%s</loc></url>\n" % u for u in urls) + "</urlset>\n")
-    print("built index.html, %d section pages and %d one-page takeaways" % (len(PAGES), len(TALKS)))
+    print("built index.html, %d section pages and one-page takeaways: %d" % (len(PAGES), len(TALKS)))
 
 
 if __name__ == "__main__":

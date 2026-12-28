@@ -23,6 +23,7 @@ PAIRS = {
     'throw': 'explore/throwing-robots.md',
     'watch': 'explore/listen-and-watch.md',
     'talk-sergey-levine': 'explore/talks/sergey-levine.md',
+    'talk-marc-raibert': 'explore/talks/marc-raibert.md',
     'nature': 'explore/nature-and-curiosity.md',
     'future': 'discuss/questions-and-shared-standards.md',
     'events': 'events/README.md',

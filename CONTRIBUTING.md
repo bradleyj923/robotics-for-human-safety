@@ -19,13 +19,14 @@ Update the Markdown page **and** the matching section in `src/guide.html` when c
 | `explore/throwing-robots.md` | `throw` |
 | `explore/listen-and-watch.md` | `watch` |
 | `explore/talks/sergey-levine.md` | `talk-sergey-levine` |
+| `explore/talks/marc-raibert.md` | `talk-marc-raibert` |
 | `explore/nature-and-curiosity.md` | `nature` |
 | `discuss/questions-and-shared-standards.md` | `future` |
 | `events/README.md` | `events` |
 | `WHATS-NEW.md` | `whats-new` |
 | `SOURCES.md` | `sources` |
 
-A **one-page takeaway** covers one conversation: who is speaking, the main points, a few short clips, and something to think about or try. Many readers are students who are simply fascinated by robots, so keep these pages about the robots. One short “Push it further” question can open up the wider world, with a link to the accountability page for the rest. Read the full transcript first. Clips play through YouTube’s own player with a start and an end time; nothing is copied. Add the page to `TALKS` in the builder (not `PAGES`), to `PAIRS` in the sync checker, and to the list at the top of Listen & watch.
+A **one-page takeaway** covers one conversation: who is speaking, the main points, a few short clips, and something to think about or try. Many readers are students who are simply fascinated by robots, so keep these pages about the robots. One short “Push it further” question can open up the wider world, with a link to the accountability page for the rest. It is where Mutually Assured Prosperity comes in: draw it from something people in the interview did together, not from the day’s news. Read the full transcript first. Clips play through YouTube’s own player with a start and an end time; nothing is copied. Add the page to `TALKS` in the builder (not `PAGES`), to `PAIRS` in the sync checker, and to the “News you can use” list at the top of Listen & watch.
 
 The README is a landing page rather than an exact copy. Review its summaries, counts and curator information alongside the homepage sections `start`, `guide` and `curator`. Keep the four visual-guide source links in the README. If a new section is added, update `PAGES` and `GROUPS` in the builder and `PAIRS` in the sync checker. Mirror the navigation groups in the Markdown README.
 
