@@ -21,6 +21,7 @@ Update the Markdown page **and** the matching section in `src/guide.html` when c
 | `explore/nature-and-curiosity.md` | `nature` |
 | `discuss/questions-and-shared-standards.md` | `future` |
 | `events/README.md` | `events` |
+| `WHATS-NEW.md` | `whats-new` |
 | `SOURCES.md` | `sources` |
 
 The README is a landing page rather than an exact copy. Review its summaries, counts and curator information alongside the homepage sections `start`, `guide` and `curator`. Keep the four visual-guide source links in the README. If a new section is added, update `PAGES` and `GROUPS` in the builder and `PAIRS` in the sync checker. Mirror the navigation groups in the Markdown README.

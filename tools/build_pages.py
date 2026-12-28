@@ -46,9 +46,11 @@ PAGES = [
     ("future", "build-a-better-future.html", "Build a better future",
      "Shared problems, shared standards, and a design challenge for a group."),
     ("events", "events.html", "Events", "Dates and events connected to this collection."),
+    ("whats-new", "whats-new.html", "What's new",
+     "New additions and substantive updates, newest first, with the last update date."),
     ("sources", "sources.html", "Sources", "Sources and the editorial approach behind every example."),
 ]
-GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('sources', '☷')])]
+GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('whats-new', '✚'), ('sources', '☷')])]
 HOME_SECTIONS = ["start", "guide", "curator"]
 EDITORIAL_CSS_PAGES = {
     "military-robots-for-safety.html", "robotics-and-accountability.html", "events.html", "listen-and-watch.html",

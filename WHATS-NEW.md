@@ -1,0 +1,16 @@
+# What's new
+
+**Last updated: December 27, 2026.**
+
+New additions and substantive updates to this collection, newest first. Small typo and link fixes are not listed.
+
+## December 27, 2026
+
+- **DARPA RoboScout triage example added** to [Rescue & response](explore/real-world-robotics.md). The University of Maryland team won the Systems competition and the $1.5 million grand prize at the DARPA Triage Challenge finals, using drones and three Spot robot dogs to find simulated casualties and help medics sort who needs help first.
+- **Lex Fridman chapter timestamps linked** on [Listen & watch](explore/listen-and-watch.md). Twenty chapter times now open the video at that exact moment.
+- **Source labels refreshed.** Older sources now carry their year, and the event details check date was updated after verification against organizer pages.
+- **This What's new page added**, so additions like these are easy to find and the last update date is always visible.
+
+## December 24, 2026
+
+- **Accountability update:** the two December 2026 bills on vehicles and chips, added to [Who is accountable?](discuss/robotics-and-accountability.md).
