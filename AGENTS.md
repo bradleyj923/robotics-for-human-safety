@@ -33,4 +33,4 @@ This is the public `bradleyj923/robotics-for-human-safety` project, not a privat
 
 ## Pages here are Brad's final word (Brad, December 28, 2026)
 
-Pages here are Brad's final word when published. Add no notes about authorship, drafting or status to a page, a byline, a footer or a list of updates. Source notes, dates and limits on what a study shows stay, because they are part of the content. Say who worked on a change in the commit message, not on the page.
+Pages here are Brad's final word when published. Write each page so it stands behind what it says. Leave out any line that hedges the page as a whole or explains how it was made. If a point is uncertain, fix it, or state the specific limit beside that point; raise any other doubt with Brad directly. Add no notes about authorship, drafting or status to a page, a byline, a footer or a list of updates. Source notes, dates and limits on what a study shows stay, because they are part of the content. Say who worked on a change in the commit message, not on the page.

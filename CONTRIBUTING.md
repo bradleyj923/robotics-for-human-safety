@@ -52,6 +52,7 @@ python -m pip install -r tools/requirements-checks.txt
 python tools/build_pages.py
 python -m unittest discover -s tests -v
 python tools/check_sync.py
+python tools/check-wording.py
 ```
 
 Commit the source edits and regenerated pages together. `src/site-date.txt` is the editorial date in `YYYY-MM-DD` form. Update it for a substantive content revision, not merely because a build ran. `SITE_DATE=YYYY-MM-DD` can override it for a local preview; the checker always uses the committed date. The footer's separate “Sources checked” date must only change after an actual source review.
