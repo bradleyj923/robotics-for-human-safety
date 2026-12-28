@@ -2,6 +2,13 @@
 
 The official episode pages and chapter outlines were reviewed for these seven selections; this is a curated listening guide, not a claim to have watched every episode end to end. Our takeaways are discussion prompts, not quotations from the guests. These are starting points, not a requirement to consume hours of media. Pick one chapter, watch one demonstration, and bring a question back to the group.
 
+## One-page takeaways
+
+One conversation per page: who is speaking, the main points, short clips, and what to think about.
+
+[**Sergey Levine on robots that learn**](talks/sergey-levine.md)
+Dwarkesh Podcast, December 22, 2026. A Berkeley professor and robotics founder on why the hard part is what goes wrong. Six minutes of clips from a 71-minute interview.
+
 ## Seven Lex Fridman conversations
 
 Thank you to Lex Fridman for making room for these long, thoughtful conversations, and to the guests for sharing their work, curiosity and hard-earned experience. Their generosity gives students and lifelong learners a chance to hear how ambitious ideas are questioned, tested and built. The links below lead to the original conversations so you can explore them in full.
