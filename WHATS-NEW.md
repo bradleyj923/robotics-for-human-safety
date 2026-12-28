@@ -1,8 +1,12 @@
 # What's new
 
-**Last updated: December 27, 2026.**
+**Last updated: December 28, 2026.**
 
 New additions and substantive updates to this collection, newest first. Small typo and link fixes are not listed.
+
+## December 28, 2026
+
+- **First one-page takeaway:** [Sergey Levine on robots that learn](explore/talks/sergey-levine.md), with five short clips, on [Listen & watch](explore/listen-and-watch.md).
 
 ## December 27, 2026
 

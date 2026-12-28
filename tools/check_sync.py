@@ -22,6 +22,7 @@ PAIRS = {
     'farm': 'explore/farms-and-food.md',
     'throw': 'explore/throwing-robots.md',
     'watch': 'explore/listen-and-watch.md',
+    'talk-sergey-levine': 'explore/talks/sergey-levine.md',
     'nature': 'explore/nature-and-curiosity.md',
     'future': 'discuss/questions-and-shared-standards.md',
     'events': 'events/README.md',
@@ -52,7 +53,7 @@ def check_parity(root=ROOT):
     source = (root / 'src/guide.html').read_text(encoding='utf-8')
     sections = dict(re.findall(r'(?s)<section id="([^"]+)">(.*?)</section>', source))
     errors = []
-    expected = {page[0] for page in build_pages.PAGES}
+    expected = {page[0] for page in build_pages.PAGES + build_pages.TALKS}
     if expected != set(PAIRS):
         errors.append('Update PAIRS for the section pages in build_pages.PAGES')
     for section, filename in PAIRS.items():

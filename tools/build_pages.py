@@ -50,6 +50,12 @@ PAGES = [
      "New additions and substantive updates, newest first, with the last update date."),
     ("sources", "sources.html", "Sources", "Sources and the editorial approach behind every example."),
 ]
+# One-page takeaways of single conversations. They hang off Listen & watch
+# instead of taking a tile on the home page. Newest first.
+TALKS = [
+    ("talk-sergey-levine", "talk-sergey-levine.html", "Sergey Levine on robots that learn",
+     "A one-page takeaway of a 71-minute interview: who he is, his main points, five short clips and what to think about."),
+]
 GROUPS = [('protect', 'Protect people', [('rescue', '🔥'), ('care', '✚'), ('military-safety', '⬟'), ('accountability', '⚖')]), ('build', 'Build and explore', [('frontiers', '✦'), ('industry', '⚙'), ('farm', '♣'), ('throw', '◉'), ('nature', '❋')]), ('learn', 'Stories and resources', [('story', '✎'), ('watch', '▶'), ('future', '✧'), ('events', '▦'), ('whats-new', '✚'), ('sources', '☷')])]
 HOME_SECTIONS = ["start", "guide", "curator"]
 EDITORIAL_CSS_PAGES = {
@@ -104,7 +110,7 @@ def main():
     sections = {}
     for m in re.finditer(r"(?s)<section id=\"([^\"]+)\">.*?</section>", src):
         sections[m.group(1)] = m.group(0)
-    known = [p[0] for p in PAGES] + HOME_SECTIONS
+    known = [p[0] for p in PAGES + TALKS] + HOME_SECTIONS
     missing = [k for k in sections if k not in known]
     assert not missing, "section with no page assigned: %s" % missing
     assert all(k in sections for k in known), "a listed section is not in src/guide.html"
@@ -114,7 +120,7 @@ def main():
     for sid in HOME_SECTIONS:
         for i in re.findall(r"\bid=\"([^\"]+)\"", sections[sid]):
             where[i] = "index.html"
-    for sid, fname, _, _ in PAGES:
+    for sid, fname, _, _ in PAGES + TALKS:
         for i in re.findall(r"\bid=\"([^\"]+)\"", sections[sid]):
             where[i] = fname
 
@@ -130,7 +136,7 @@ def main():
             if page == "index.html":
                 return 'href="./#%s"' % target
             # a link to a whole section goes to the top of its page
-            if any(target == p[0] for p in PAGES):
+            if any(target == p[0] for p in PAGES + TALKS):
                 return 'href="%s"' % page
             return 'href="%s#%s"' % (page, target)
         return re.sub(r'href="#([^"]*)"', fix, fragment)
@@ -151,6 +157,8 @@ def main():
             '<link rel="stylesheet" href="assets/editorial.css">'
             if this_file in EDITORIAL_CSS_PAGES else ""
         )
+        if this_file in [t[1] for t in TALKS]:
+            editorial_css = '<link rel="stylesheet" href="assets/talks.css">'
         return (
             '<!doctype html><html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -182,7 +190,7 @@ def main():
     redirect = {}
     for i, pg in where.items():
         if pg and pg != "index.html":
-            redirect[i] = pg if any(i == p[0] for p in PAGES) else "%s#%s" % (pg, i)
+            redirect[i] = pg if any(i == p[0] for p in PAGES + TALKS) else "%s#%s" % (pg, i)
     script = ("<script>(function(){var m=%s;function go(){var h=location.hash.slice(1);"
               "if(m[h]){location.replace(m[h]);}}go();window.addEventListener('hashchange',go);})();</script>") % (
         "{" + ",".join('"%s":"%s"' % kv for kv in sorted(redirect.items())) + "}")
@@ -203,11 +211,22 @@ def main():
         body = relink(sections[sid], fname).replace("</section>", pager + "</section>")
         write(fname, page(fname, "%s – %s" % (label.replace("&", "and"), SITE), desc, sub_header, body))
 
+    # ---- one-page takeaways
+    for sid, fname, label, desc in TALKS:
+        sub_header = (
+            '<header id="top" class="sub"><div class="inner"><div class="eyebrow"><a href="./">%s</a> · Listen &amp; watch</div>'
+            "<h1>%s</h1><p>%s</p></div></header>"
+        ) % (SITE, html.escape(label), html.escape(desc))
+        pager = ('<div class="pager"><a href="listen-and-watch.html">← Listen &amp; watch</a>'
+                 '<a href="./#sections">All sections</a></div>')
+        body = relink(sections[sid], fname).replace("</section>", pager + "</section>")
+        write(fname, page(fname, "%s – %s" % (label, SITE), desc, sub_header, body))
+
     # ---- sitemap
-    urls = [BASE] + [BASE + p[1] for p in PAGES]
+    urls = [BASE] + [BASE + p[1] for p in PAGES + TALKS]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join("  <url><loc>%s</loc></url>\n" % u for u in urls) + "</urlset>\n")
-    print("built index.html and %d section pages" % len(PAGES))
+    print("built index.html, %d section pages and %d one-page takeaways" % (len(PAGES), len(TALKS)))
 
 
 if __name__ == "__main__":
