@@ -9,6 +9,9 @@ One conversation per page: who is speaking, the main points, short clips, and wh
 [**Sergey Levine on robots that learn**](talks/sergey-levine.md)
 Dwarkesh Podcast, December 22, 2026. A Berkeley professor and robotics founder on why the hard part is what goes wrong. Six minutes of clips from a 71-minute interview.
 
+[**Ayanna Howard on trusting robots**](talks/ayanna-howard.md)
+Lex Fridman Podcast, January 17, 2020. A robot builder on why we trust robots, and when we trust them too much. Five minutes of clips.
+
 [**Marc Raibert on robots that fall**](talks/marc-raibert.md)
 Lex Fridman Podcast, February 16, 2024. The founder of Boston Dynamics on robots that run, fall and get back up. Five minutes of clips.
 
@@ -30,7 +33,7 @@ Thank you to Lex Fridman for making room for these long, thoughtful conversation
 **Listen for:** What do animals do effortlessly that machines struggle to do?
 
 ### Ayanna Howard · Human-Robot Interaction and Safety-Critical Systems
-**Start here for:** safety, trust and robots that work with people. The episode explores assistive systems, extreme environments and ethical responsibility. [Ayanna Howard interview](https://lexfridman.com/ayanna-howard/)
+**Start here for:** safety, trust and robots that work with people. The episode explores assistive systems, extreme environments and ethical responsibility. [Ayanna Howard interview](https://lexfridman.com/ayanna-howard/) · [Our one-page takeaway](talks/ayanna-howard.md)
 
 **Useful chapters:** safety-critical algorithms at [**20:03**](https://www.youtube.com/watch?v=J21-7AsUcgM&t=1203s); human-robot interaction at [**57:11**](https://www.youtube.com/watch?v=J21-7AsUcgM&t=3431s); trust at [**1:02:38**](https://www.youtube.com/watch?v=J21-7AsUcgM&t=3758s).
 
