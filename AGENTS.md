@@ -30,3 +30,7 @@ This is the public `bradleyj923/robotics-for-human-safety` project, not a privat
 ## Copy-ready session prompt
 
 > Work in `bradleyj923/robotics-for-human-safety`. Read `AGENTS.md` and `CONTRIBUTING.md`, then check the latest `main` and open PRs. Take the “Next assignment” section as the brief. Strengthen the military and accountability pages, add informative visuals, and refresh the events calendar. Make clear that mutually assured prosperity starts with the belief that rival societies both get to prosper; verification is how you make an agreement credible, not the whole idea. Keep the visual site and GitHub text edition current together. Rebuild and test, sanity-check mobile and desktop, and show the changes in one PR, then merge it yourself once the work is complete, checks are clean and there is no conflict. Do not deploy or change Pages settings.
+
+## Pages here are Brad's final word (Brad, December 28, 2026)
+
+Pages here are Brad's final word when published. Add no notes about authorship, drafting or status to a page, a byline, a footer or a list of updates. Source notes, dates and limits on what a study shows stay, because they are part of the content. Say who worked on a change in the commit message, not on the page.
