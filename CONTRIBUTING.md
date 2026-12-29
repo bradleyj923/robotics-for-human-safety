@@ -55,7 +55,7 @@ python tools/check_sync.py
 python tools/check-wording.py
 ```
 
-Commit the source edits and regenerated pages together. `src/site-date.txt` is the editorial date in `YYYY-MM-DD` form. Update it for a substantive content revision, not merely because a build ran. `SITE_DATE=YYYY-MM-DD` can override it for a local preview; the checker always uses the committed date. The footer's separate “Sources checked” date must only change after an actual source review.
+Commit the source edits and regenerated pages together. `src/site-date.txt` is the editorial date in `YYYY-MM-DD` form. Update it for a substantive content revision, not merely because a build ran. `SITE_DATE=YYYY-MM-DD` can override it for a local preview; the checker always uses the committed date. The footer carries no month, so it can’t go stale: its year changes by itself each January 1 in the visitor’s browser, and it links to What’s new. A check date belongs beside the item that was checked, as on the Events page, and changes only after an actual check. The whole collection’s sources were last checked together in November 2026.
 
 The checks run on pull requests, read repository contents only, and do not deploy. They check:
 

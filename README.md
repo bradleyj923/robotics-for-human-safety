@@ -91,7 +91,7 @@ A loud alarm matters. A precise location adds something different. A safe route,
 
 This is an independent educational collection, not an emergency-response manual or an endorsement by a school, public agency, interview guest or featured company. See [sources and editorial approach](SOURCES.md).
 
-*Collection updated December 2026. Event dates and examples are dated rather than silently treated as current forever.*
+*This collection is ongoing, and [What's new](WHATS-NEW.md) lists each update. Event dates and examples are dated rather than silently treated as current forever.*
 
 ## About the curator
 
@@ -111,7 +111,7 @@ The site at https://bradleyj923.github.io/robotics-for-human-safety/ has a home 
 
 - Edit `src/guide.html`, which holds the whole guide as one file, and the matching text file under `explore/`, `stories/` or `discuss/`.
 - Run `python tools/build_pages.py`.
-- The "Updated" month in the byline comes from the committed editorial date in `src/site-date.txt`, not the build clock. Change that date when publishing a substantive content update. The "Sources checked" month in the footer is changed by hand, only after the sources are rechecked. It writes `index.html`, the section pages and `sitemap.xml`, and it stops if a section has no page assigned or a link points nowhere.
+- The "Updated" month in the byline comes from the committed editorial date in `src/site-date.txt`, not the build clock. Change that date when publishing a substantive content update. The footer carries no month: its year changes by itself each January 1, and it links to What's new. The builder writes `index.html`, the section pages and `sitemap.xml`, and it stops if a section has no page assigned or a link points nowhere.
 - Commit the source and the generated pages together.
 
 Old links to a section of the former single page, such as `#farm`, forward to the new page.
