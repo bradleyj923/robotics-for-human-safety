@@ -48,6 +48,9 @@ This collection is Bradley Shogren's exploration of robotics for human safety, g
 - [Unitree company about page](https://www.unitree.com/mobile/about/)
   Company self-description. Use a coordinated performance as a starting point for questions about control, timing and the difference between demonstrations and field conditions.
 
+- [UBS Billionaire Ambitions Report 2026, pp. 26–27](https://www.ubs.com/content/dam/assets/wm/static/bar/billionaire-ambitions-report-en-2026.pdf#page=26)
+  Expectations of 111 responding billionaire clients about separate technologies over the next 15 years; not evidence of the benefits of combining technologies. See methodology on pp. 34–35.
+
 ## Corrections and contributions
 
 Open an issue with the page, the claim and a better source. A good contribution explains why the example matters, what was demonstrated, and what a curious reader might investigate next. Keep contributions constructive, nonpartisan and focused on people and evidence.
