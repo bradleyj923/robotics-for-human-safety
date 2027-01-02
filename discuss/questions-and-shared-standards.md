@@ -36,6 +36,28 @@ Would a common test course for smoke, rubble, stairs and weak communications mak
 - [IMO: Maritime Safety Committee, 112th session, December 14 to 18, 2026](https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-112-meeting-summary.aspx)
   - The IMO's own meeting summary. Supports the experience-building phase for the non-mandatory autonomous-ship code, the 2030 and 2032 road map dates, and the optional two-way distress beacon service.
 
+### How can people work safely alongside humanoid robots?
+
+[South Korea's Humanoid Robot Safety Guidelines, announced December 29, 2026](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2842/view)
+
+Imagine a person and a humanoid robot carrying parts through the same warehouse aisle. What would have to be true for both to use that space safely?
+
+South Korea's Ministry of Trade, Industry and Resources and Ministry of Employment and Labor have developed guidance for that very question. It covers legged and wheeled humanoid robots in industrial and robot-training environments and helps employers meet existing workplace safety obligations. It is interim administrative guidance, not a new law or a worldwide standard.
+
+**1. Assess the actual work.** Sharing a space without a separate fence is possible under specified conditions, after risks have been assessed and suitable protections put in place. Some tasks require additional protections under Korean law. Where substantial risk remains, separation or access control may still be needed.
+
+**2. Prevent collisions and trapping.** The guidance addresses detection of nearby people, restrictions on speed and force, and protective stopping. What matters is whether those protections work in the particular environment.
+
+**3. Account for falls and electrical risks.** A balancing robot can lose its stability, even when a person expects it to be safely stopped. The guide addresses stability, charging equipment and emergency stopping.
+
+**4. Make responsibility clear.** Safe design and safety information begin with the manufacturer; installation and workplace operation bring additional responsibilities. Workers need training and practical ways to raise concerns about the equipment they work beside.
+
+**5. Learn as experience grows.** Korea's [first-edition guide (Korean)](https://www.motir.go.kr/attach/down/aa4abe331409819421ff269b271f06a6/be40d488ca5cd2d41cedb3becb8ddff3#page=1) provides worked examples and a checklist for robot-data-collection environments. The ministries intend to explain the guidance to businesses in January 2027 and refine it as they learn from real applications.
+
+There is already an international foundation. Korea's risk-assessment approach draws on ISO 12100, and it has considered [ISO/CD 25785-1](https://www.iso.org/standard/91469.html), a developing standard for industrial mobile robots that actively maintain their balance. That project is not yet a published standard. Other countries and their industries can examine the Korean guidance while developing their own evidence and contributing through their national standards organizations.
+
+> **A question for all of us.** What would make it possible for a safety lesson learned in one country's warehouse to help a worker in another? Could researchers, workers, manufacturers and regulators share evidence and build compatible standards, so a good safety solution can be reused without sacrificing local protections?
+
 ### 3. Useful cooperation without blind trust
 How could a public-safety organization evaluate cybersecurity, software updates, data access, repairability and supplier reliability consistently? What should be demonstrated rather than assumed, regardless of a vendor's nationality?
 

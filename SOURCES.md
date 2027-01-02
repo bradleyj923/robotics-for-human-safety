@@ -37,6 +37,10 @@ This collection is Bradley Shogren's exploration of robotics for human safety, g
   Report of a controlled demonstration with a dummy, not a real rescue. Accuracy figures are the project team's; regular service was planned for February 2027.
 - [IMO: MSC 112 meeting summary, December 2026](https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-112-meeting-summary.aspx)
   Primary source for the autonomous-ship code experience-building phase and the optional two-way distress beacon standards. The code is non-mandatory and the beacon service optional; effect depends on adoption.
+- [Korea Develops Humanoid Robot Safety Guidelines Ahead of International Standards](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2842/view)
+  Joint MOTIR/MOEL announcement, December 29, 2026. Interim occupational safety guidance, conditional shared-space work and ongoing refinement. See also [official Korean guide, first edition, December 2026](https://www.motir.go.kr/attach/down/aa4abe331409819421ff269b271f06a6/be40d488ca5cd2d41cedb3becb8ddff3#page=1), especially I-II, Appendix 2, Appendix 9 and FAQ 3-4.
+- [ISO/CD 25785-1](https://www.iso.org/standard/91469.html)
+  Committee-stage project addressing dynamically stable industrial mobile robots, not a published standard.
 - [Lex Fridman podcast archive](https://lexfridman.com/podcast/)
   Find the original conversations and give the interviewer and guests the credit and attention their work deserves.
 - [Luminary Physics AI DevDay](https://luminary.ai/devday/)
