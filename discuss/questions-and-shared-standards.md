@@ -67,6 +67,17 @@ If a technology has both protective and destructive uses, what can its designers
 ### 5. Who gets the benefits?
 A breakthrough that only the richest institutions can afford leaves many people behind. Could simpler designs, shared training, modular parts or open test methods widen access without sacrificing safety?
 
+## What becomes possible when technologies converge?
+
+The UBS Billionaire Ambitions Report 2026 surveyed 111 billionaire clients. Looking ahead 15 years, 81% identified artificial intelligence as a technology likely to drive positive societal change, and 73% identified intelligent automation and robotics. The same percentages selected those technologies for wealth creation. These are respondents’ expectations, not predictions of what will actually happen.
+
+Now imagine the technologies working together. A sensor detects something unusual in a building; AI helps interpret the readings; a robot investigates an area too hazardous for a person; reliable communications bring the information back to a responder. A useful result depends on the whole system, including people who can make the final decision.
+
+The survey ranked technologies separately; it did not measure the benefit of combining them. That is our question to explore. What can AI, robotics and communications accomplish together that none could do alone? How could we test whether the combination makes people safer, while keeping it affordable, secure and accountable?
+
+[UBS Billionaire Ambitions Report 2026, pp. 26–27](https://www.ubs.com/content/dam/assets/wm/static/bar/billionaire-ambitions-report-en-2026.pdf#page=26)
+  Investor expectations and concerns about technology obsolescence and regulatory uncertainty. See also the survey methodology on pp. 34–35.
+
 ## Yesterday's limitation is not a permanent boundary
 
 Think about Brad's example of AI-generated pictures: awkward hands and extra fingers became an easy shorthand for what image models could not do well. As the tools improved, that shorthand became less useful. The lesson is not that every difficult problem will disappear. It is that we should keep testing our assumptions instead of turning a limitation we once observed into a permanent rule.

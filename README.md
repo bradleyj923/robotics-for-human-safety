@@ -13,7 +13,7 @@ A firefighter searching a smoke-filled building. A ranger climbing toward an inj
 
 This collection, curated by **[Bradley Shogren](https://bradleyshogren.com)**, brings together rescue stories, engineering examples and conversations with people building the future. It is for curious students, educators, responders, engineers and anyone who wants to turn “What if?” into a better question.
 
-**What's new:** eight long interviews about robots, each cut down to [one page with short clips](explore/listen-and-watch.md). [See all updates](WHATS-NEW.md)
+**What's new:** [Happy 2027!](WHATS-NEW.md#happy-2027) New ideas for AI and robotics, rescue examples, shared safety rules and privacy clips. [See all updates](WHATS-NEW.md)
 
 ## Choose your starting point
 

@@ -24,11 +24,11 @@ A heart attack blocks blood flow to heart muscle; cardiac arrest means the heart
 
 ### This part is already being tested
 
-**Sweden:** In a study published in 2023, drones delivered AEDs before ambulances in 37 of the 55 cases with comparable arrival times, gaining a median 3 minutes and 14 seconds in those earlier deliveries. Bystanders attached the delivered AED before EMS arrival in six confirmed cardiac arrests. The important next step is not merely getting equipment to the address, but getting it into use.
+**Sweden:** In a study published in 2023, drones delivered AEDs before ambulances in 37 of the 55 cases with comparable arrival times, gaining a median 3 minutes and 14 seconds in those earlier deliveries. Of the 37 earlier deliveries, 18 were confirmed out-of-hospital cardiac arrests treated by EMS, and the delivered AED was attached before EMS arrival in six of those 18. The important next step is not merely getting equipment to the address, but getting it into use.
 
 **United States:** Duke Health reported in November 2025 that a clinical trial in Clemmons, North Carolina, was dispatching AED drones during real 911 calls, alongside EMS. A dispatcher coordinates with a drone pilot, the aircraft lowers the AED by winch, and the dispatcher guides a bystander in retrieving and using it. That is remarkably close to Brad's starting question, not a scenario that must wait until 2050.
 
-**Your move:** The drone arrived first in 37 of 55 comparable cases, and the AED was attached in six. Much of the remaining gap is human: finding the box, opening it, daring to use it. Design the first sixty seconds after the AED lands for a frightened person who has never seen one.
+**Your move:** Earlier delivery is only one measure of success. Of 18 confirmed, EMS-treated cardiac arrests with earlier drone delivery, the delivered AED was attached before EMS arrival in six. What could make the handoff safer, clearer or faster for a bystander? Design the first sixty seconds after the AED lands for a frightened person who has never seen one.
 
 ### The next design challenge: a neighborhood response network
 
