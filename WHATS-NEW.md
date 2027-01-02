@@ -8,19 +8,20 @@ New additions and substantive updates to this collection, newest first. Small ty
 
 [Happy 2027!](#happy-2027) New ideas for AI and robotics, rescue examples, shared safety rules and privacy clips.
 
-- **[Happy 2027!](#happy-2027)** Let’s build a safer, more connected world together.
+### Happy 2027!
+
+Here’s to a year of curiosity, shared discoveries and people helping people, with a little help from robots. Let’s build a safer, more connected world together.
+
+[<img src="assets/happy-2027.webp" alt="Happy 2027! People and friendly rescue robots from around the world gather under a glowing globe." width="320">](assets/happy-2027.webp)
+
+### Latest updates
+
 - **[What becomes possible when technologies converge?](discuss/questions-and-shared-standards.md#what-becomes-possible-when-technologies-converge)** Explore the UBS billionaire survey and a question about combining AI, robotics and communications for human safety.
 - **[Kate Darling privacy and ethics clips added](explore/talks/kate-darling.md#seven-minutes-of-highlights)** to her one-page takeaway: privacy, data concerns, and ethics in robotics, with a new main point on privacy as a safety issue.
 - **[Ground robot evacuation added](explore/real-world-robotics.md#7-send-the-machine-on-the-trip-no-one-should-make)** to Rescue & response as example 7. On Christmas Eve, two remotely piloted ground robots carried four civilians and their belongings out of a front-line village in Ukraine's Kharkiv region, on a trip too dangerous for people to make.
 - **[Pungdeong rescue system added](explore/real-world-robotics.md#also-being-tested-hear-the-splash-send-the-lifebuoy)** to Rescue & response. In Seoul, bridge sensors that hear a splash can summon a drone with a lifebuoy while a human operator decides on the drop. Demonstrated with a dummy on December 24, 2026; regular service planned for February 2027.
 - **[Shared rules for autonomous ships added](discuss/questions-and-shared-standards.md#a-working-example-rules-for-ships-with-no-one-aboard)** to Build a better future. The IMO endorsed an experience-building phase for its autonomous-ship safety code and adopted optional two-way distress beacon standards, a Mutually Assured Prosperity example of countries agreeing common safety rules.
 - **[South Korean humanoid safety example added](discuss/questions-and-shared-standards.md#how-can-people-work-safely-alongside-humanoid-robots)** to Build a better future: conditional shared-space work, five practical safety topics and the opportunity to learn across borders as international standards develop.
-
-### Happy 2027!
-
-Here’s to a year of curiosity, shared discoveries and people helping people, with a little help from robots. Happy New Year!
-
-![Happy 2027! People and friendly rescue robots from around the world gather under a glowing globe, celebrating a safer and more connected future.](assets/happy-2027.webp)
 
 ## December 28, 2026
 

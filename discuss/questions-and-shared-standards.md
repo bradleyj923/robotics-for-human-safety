@@ -73,6 +73,10 @@ The UBS Billionaire Ambitions Report 2026 surveyed 111 billionaire clients. Look
 
 Now imagine the technologies working together. A sensor detects something unusual in a building; AI helps interpret the readings; a robot investigates an area too hazardous for a person; reliable communications bring the information back to a responder. A useful result depends on the whole system, including people who can make the final decision.
 
+![Concept illustration showing a building sensor sending unusual readings to an AI dashboard, an inspection robot exploring the building, and human responders receiving information outside.](../assets/technology-convergence.webp)
+
+*Illustrative scenario: sensors, AI, robotics and communications work together to help human responders make the final decision.*
+
 The survey ranked technologies separately; it did not measure the benefit of combining them. That is our question to explore. What can AI, robotics and communications accomplish together that none could do alone? How could we test whether the combination makes people safer, while keeping it affordable, secure and accountable?
 
 [UBS Billionaire Ambitions Report 2026, pp. 26–27](https://www.ubs.com/content/dam/assets/wm/static/bar/billionaire-ambitions-report-en-2026.pdf#page=26)
