@@ -180,6 +180,8 @@ def main():
         )
         if this_file in [t[1] for t in TALKS]:
             editorial_css = '<link rel="stylesheet" href="assets/talks.css">'
+        if this_file in {"whats-new.html", "build-a-better-future.html"}:
+            editorial_css += '<link rel="stylesheet" href="assets/update-illustrations.css">'
         return (
             '<!doctype html><html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -217,8 +219,9 @@ def main():
         "{" + ",".join('"%s":"%s"' % kv for kv in sorted(redirect.items())) + "}")
     # The box above the topic tiles shows the newest date on the What's new page
     # and the one-line summary (class "latest") written directly under it.
-    newest = re.search(r'<h3>([^<]+)</h3>\s*<p class="latest">(.*?)</p>\s*<ul>', sections["whats-new"])
-    first_date = re.search(r"<h3>([^<]+)</h3>", sections["whats-new"]).group(1)
+    date_heading = r'<h3(?:\s+[^>]*)?>([^<]+)</h3>'
+    newest = re.search(date_heading + r'\s*<p class="latest">(.*?)</p>', sections["whats-new"])
+    first_date = re.search(date_heading, sections["whats-new"]).group(1)
     assert newest and newest.group(1) == first_date, (
         'The newest date on What\'s new needs a one-line <p class="latest"> summary under it')
     latest = ('<section class="latest-box" id="latest"><h2>What\'s new · %s</h2><p>%s</p>'

@@ -1,0 +1,41 @@
+/* A greeting should introduce the updates, not push readers past them. */
+#happy-2027 { scroll-margin-top: 12px; }
+.new-year-greeting {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 230px);
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border: 1px solid #d5e5e9;
+  border-radius: 15px;
+  background: #f4f8f9;
+  margin-bottom: 14px;
+}
+.new-year-greeting p { margin: 0; }
+.new-year-greeting figure { margin: 0; min-width: 0; }
+.new-year-greeting figure a { display: block; }
+.new-year-greeting img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.new-year-greeting figcaption {
+  font-size: .72rem;
+  color: #3e5362;
+  text-align: center;
+  margin-top: 3px;
+}
+.updates-heading { margin-top: 12px; }
+.convergence-illustration { max-width: 760px; }
+@media (max-width: 600px) {
+  .new-year-greeting {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
+    align-items: start;
+    gap: 10px;
+    padding: 10px;
+    font-size: .92rem;
+    line-height: 1.45;
+  }
+  .new-year-greeting img { max-height: 136px; width: auto; max-width: 100%; margin: auto; }
+}
