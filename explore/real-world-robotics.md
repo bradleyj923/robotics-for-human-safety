@@ -110,6 +110,28 @@ Flashover is a dangerous transition in a compartment fire, when conditions can e
 - [University of Maryland RoboScout: news](https://roboscout.umd.edu/news-2/)
   - The team's own coverage list, including the drones and three Spot robot dogs used to find and assess disaster victims.
 
+## 7. Send the machine on the trip no one should make
+
+**Evidence: real deployment, remotely piloted.** On Christmas Eve, December 24, 2026, Ukrainian soldiers used two remotely piloted ground robots, each about the size of a golf cart, to evacuate four civilians from a front-line village in the Kharkiv region. One robot carried the people, including 88-year-old Nina Posunko. The other carried their belongings. The robots travelled about 20 kilometers into an area where drones watch for anything that moves, guided from a command post, with a speaker on the robot so soldiers could talk the evacuees through boarding. An Associated Press team watched the mission from start to finish and met the four people when they arrived.
+
+**What this showed, and what it did not.** This was not a demonstration. It was a planned operation that took three days to prepare and used a holiday lull in the fighting. The robots were remotely piloted, not autonomous, and the connection dropped and returned during the trip. Hundreds of evacuation requests from front-line areas are still pending, so one successful mission is not a solved problem. It does show the core idea of this collection in its starkest form: when a trip is too dangerous for a person, send a machine, and keep people in charge of the decisions.
+
+**Ask:** What has to keep working when the video freezes, the road is blocked, or the person waiting cannot climb aboard without help? How does the system prove to frightened people that it is safe to trust?
+
+- [Associated Press: Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village](https://www.tricityrecordnm.com/articles/associated-press-new-mexico/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village/)
+  - AP reporters watched the Christmas Eve evacuation from the command post and met the evacuees on arrival. Supports the date, the four civilians, the roughly 20 kilometer trip, remote piloting, and the three days of planning.
+
+## Also being tested: hear the splash, send the lifebuoy
+
+**Evidence: public demonstration of a system entering field testing.** In Seoul, South Korea, 24 acoustic sensors on the piers of Banpo Bridge listen for splashes, screams and impacts in the Han River. When the system called Pungdeong, Korean for "splash," detects a possible person in the water, AI cross-checks camera footage, alerts rescue teams, and dispatches a drone carrying a lifebuoy. A human operator reviews the video and decides whether to release the lifebuoy, and can hold, cancel or recall the drone. At a public demonstration on December 24, 2026, a dummy was thrown into the river, the sensors heard the splash, the drone dropped a lifebuoy, and a 119 water rescue team recovered the dummy.
+
+**What this showed, and what it did not.** The December 24 event was a controlled demonstration with a mannequin, not a real rescue. The reported figure of 88 percent accuracy in assessing video situations comes from the project team's own November measurements and presentation materials, not independent testing. Regular service at Banpo Bridge is planned to start in February 2027, later than first announced, and to run through 2029, with other Han River bridges considered only after the results are in. The interesting design choice is the division of labor: sensors and AI notice and locate, a drone brings flotation in the first minutes, a person makes the release decision, and human rescuers still do the rescue.
+
+**Ask:** How often will the system cry wolf at splashes that are not people, and who decides how many false alarms are acceptable? What does it do in heavy rain, high wind or darkness, when a fall is hardest to see and hear?
+
+- [Money Today: drone dispatched after detecting splash into water](https://www.mt.co.kr/en/tech/2026/12/24/2026122415292715250)
+  - On-the-scene report of the December 24, 2026 demonstration at Banpo Bridge, with the sensor count, the human release decision, and the project team's accuracy figure labeled as theirs.
+
 ## Test every idea against the real world
 
 | Dimension | A better question |

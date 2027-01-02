@@ -16,7 +16,7 @@ Lex Fridman Podcast, April 16, 2023. An inventor who got famous for machines tha
 Lex Fridman Podcast, September 3, 2021. The co-founder of the company behind the Roomba on why easy things are hard for robots. Six minutes of clips.
 
 [**Kate Darling on robots as animals**](talks/kate-darling.md)
-Lex Fridman Podcast, October 15, 2022. A robot researcher on why we love some robots and can’t stand others. Four minutes of clips.
+Lex Fridman Podcast, October 15, 2022. A robot researcher on why we love some robots and can’t stand others. Seven minutes of clips, including privacy and ethics.
 
 [**Russ Tedrake on letting go**](talks/russ-tedrake.md)
 Lex Fridman Podcast, August 9, 2020. An MIT robot builder on letting gravity do the work, and the day his robot fell out of a car. Three and a half minutes of clips.
